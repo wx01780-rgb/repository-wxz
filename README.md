@@ -1,6 +1,24 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
-当前实验版本为 **V4.2 资源选择能力专项机理诊断**。本仓库提供可直接浏览的算法、仿真、训练、历史回放和诊断源码。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
+当前版本为 **V4.3 资源状态特征与训练充分性验证**。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
+
+[在线阅读报告](results/v4.3/report.md) · [PDF](results/v4.3/report.pdf) · [实验数据索引](results/v4.3/README.md) · [源代码与复核说明](v43/README.md) · [GitHub Releases](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v4.3)
+
+| V4.3 交付项目 | 位置与状态 |
+|---|---|
+| 完成状态 | 已完成 96 个训练窗口、384 条测试轨迹及回放。单精度压力测试有一项超限，见报告第 10 节 |
+| 实验分支与 Commit | 本地 `experiments/v4.3-resource-budget` · `50a1d765c315bc0e4684044ae7686a1744b7c9ca` |
+| GitHub 分支与标签 | [main](https://github.com/wx01780-rgb/repository-wxz/tree/main) · [hgat-ppo-v4.3](https://github.com/wx01780-rgb/repository-wxz/tree/hgat-ppo-v4.3) |
+| 实验代码与配置 | [v43](v43/) · [批准方案](v43/approval/审批方案.md) · [执行配置](results/v4.3/analysis/executed.json) · [统计脚本](v43/statistics43.py) |
+| 数据与日志 | [评价指标](results/v4.3/analysis/summary.csv) · [配对分析](results/v4.3/analysis/effects.csv) · [原特征日志](results/v4.3/train/old/history.csv) · [新特征日志](results/v4.3/train/relative/history.csv) |
+| 报告与在线文件 | [results/v4.3](results/v4.3/) · [文件校验表](results/v4.3/SHA256SUMS.txt) |
+| 下载与校验 | [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_full.zip) · [轻量复核包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_review.zip) · [SHA-256](HGAT-PPO_V4.3_SHA256.txt) |
+
+固定训练种子 42。原特征、12 窗训练的 A 组在基准场景的综合成本为 2.867，延长至 48 窗的 C 组为 1.026，在四种负载下均取得最低平均成本。新特征的短预算收益随负载变化，延长训练后四种负载的平均成本均高于 C。单种子结果不代表跨初始化的稳定性。复核记录保留单精度压力测试中一项略高于预定阈值的差异。
+
+可在本仓库根目录执行 `python v43/review.py results/v4.3` 复核已提交的表格。下载 V4.3 复核包或完整包后，在解压出的 HGAT_V43 目录执行 `python v43/review.py .`。重跑仿真所需的两份原始文档沿用 V4.2 复核包，恢复方法见 [复算步骤](v43/README.md)。
+
+## V4.2 资源选择能力专项机理诊断
 
 [查看诊断方案](v42/方案.md) · [查看复核步骤](v42/复核说明.md) · [下载 V4.2 实验数据和报告](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v4.2)
 
@@ -8,6 +26,7 @@
 
 | 研究环节 | 主要文件 |
 | --- | --- |
+| V4.3 对照实验 | [Python 特征](v43/study.py) · [C 实现](v43/relative.c) · [训练](v43/train.py) · [测试](v43/evaluate.py) · [固定状态](v43/mechanism.py) · [配对统计](v43/statistics43.py) · [复核](v43/review.py) |
 | HGAT 联合网络与 PPO 训练 | [网络](HGAT-PPO_Reproduction_V3.0/source/network.py) · [训练](HGAT-PPO_Reproduction_V3.0/source/train.py) |
 | V3.1 的 E2 模型和显式等待特征 | [模型变体](v31/variants.py) · [机理实验](v31/mechanism.py) |
 | V4.1 工作负载与调度环境 | [参数](v41/settings.json) · [任务生成](v41/workload.py) · [事件仿真](v41/engine.py) · [状态和匹配特征](v41/state.py) |
@@ -42,4 +61,6 @@ python v41/run.py test local_hand
 
 ## 版本对应
 
-本次源码取自实验仓库提交 `e1d1f4146b93287a9d40f6ea72ae17e3d3dbf0b3`。实验仓库与交付仓库的提交编号不同。既有发布标签 `hgat-ppo-v4.2` 创建于源码补交前。请从本仓库的 [main 分支](https://github.com/wx01780-rgb/repository-wxz/tree/main) 浏览源码。
+V4.3 实验源码对应 `50a1d765c315bc0e4684044ae7686a1744b7c9ca`，交付仓库的 `hgat-ppo-v4.3` 标签包含该版代码。实验仓库与交付仓库的提交编号不同。
+
+V4.2 源码对应实验仓库提交 `e1d1f4146b93287a9d40f6ea72ae17e3d3dbf0b3`。既有发布标签 `hgat-ppo-v4.2` 创建于源码补交前。请从 [V4.2 源码提交](https://github.com/wx01780-rgb/repository-wxz/tree/d9f6e2c6f5fa337671060d3537408957a654b377) 浏览对应源码。

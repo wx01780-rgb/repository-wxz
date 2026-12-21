@@ -1,0 +1,27 @@
+{
+  "I": [
+    "job",
+    "node",
+    "q",
+    "fast",
+    "kind",
+    "legal",
+    "busy",
+    "mixed",
+    "selected_busy_in_mixed",
+    "missed",
+    "busy_no_wait",
+    "single",
+    "slow",
+    "anymix"
+  ],
+  "F": [
+    "time",
+    "queue",
+    "gap",
+    "proc_gap",
+    "net_gap",
+    "queue_gap",
+    "energy_gap"
+  ]
+}

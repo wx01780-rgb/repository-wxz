@@ -1,0 +1,3 @@
+﻿feature,states,options,observations_equal,packed_update_states,validation_updates,training_stats_max,weight_rms
+old,256,7152,True,32,4,0.0,0.0
+relative,256,10593,True,32,4,0.0,0.0

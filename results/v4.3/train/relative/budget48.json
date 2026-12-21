@@ -1,0 +1,24 @@
+{
+  "primary": {
+    "feature": "relative",
+    "seed": 42,
+    "episode": 48,
+    "updates": 192,
+    "J": 2.0532576965297764,
+    "model": "ep48.pt",
+    "sha": "807b4957e519a4342d2f5e8a83c7bdb640f4eab2bc04f53a0fadbc6896118ea0",
+    "native": "ep48.npy",
+    "native_sha": "d64735cc5fbbf63040ab549df4f3214fb9cee5dcd476255c47789f24ad95f852"
+  },
+  "best": {
+    "feature": "relative",
+    "seed": 42,
+    "episode": 40,
+    "updates": 160,
+    "J": 1.464506165045967,
+    "model": "ep40.pt",
+    "sha": "45d8beac6032b9562f83b7b7aa2b88f344f7f2cdf076db2fb4ec1a471bd32cfc",
+    "native": "ep40.npy",
+    "native_sha": "07e39559c884d900395190630e78c27e148a0bb2bb357ce7d4045dff54d92cb4"
+  }
+}

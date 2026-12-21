@@ -1,0 +1,46 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;color:#152f44;background:#e9f0f1;font-size:14.5px;font-variant-numeric:tabular-nums;line-height:1.72;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0}article{position:relative;width:210mm;height:297mm;margin:16px auto;padding:13mm 15mm;background:#fff;break-after:page}
+article:last-of-type{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;color:#066f65;font-size:12px;font-weight:bold}
+header{padding-top:10px;border-top:4px solid #06766a}
+footer{border-top:1px solid #becccf;padding-top:8px;position:absolute;left:15mm;right:15mm;bottom:10mm;color:#547181;font-size:11.5px;font-weight:normal}
+h1{font-size:28px;letter-spacing:-.4px;line-height:1.38;margin:21px 0 8px}
+h2{font-size:17px;margin:18px 0 9px}
+p{margin:10px 0}.lead{font-size:15px;color:#526778;margin:0 0 18px}.fine{font-size:12.7px;color:#546b78;line-height:1.65;margin:9px 0}
+aside{border-left:4px solid #067569;background:#ebf6f3;margin:16px 0;padding:13px 16px}
+aside b{display:block;color:#076d63;font-size:15.5px;margin-bottom:4px}
+table{border-spacing:0;border-collapse:collapse;width:100%;font-size:13px;line-height:1.48}
+th,td{padding:6px 6px;text-align:right;border-bottom:1px solid #d4dfe1;white-space:nowrap}
+thead th{color:white;background:#163856;font-weight:500}
+td:first-child,th:first-child{text-align:left;padding-left:9px}
+tbody tr:nth-child(2n){background:#f3f7f8}
+tbody tr.focus td{color:#086e65;background:#e5f5f0;font-weight:bold}
+table.small{font-size:12.4px}.small td,.small th{padding:5px 5px}
+.chart{margin:9px 0}.row{height:31px;display:flex;align-items:center}.row span{width:92px}.row b{width:82px;text-align:right}.track{background:#edf1f3;height:15px;display:flex;flex:1}.track i{height:15px;display:block}
+.p0{color:#0c7668}.p1{color:#356490}.p2{color:#ac4d2d}
+svg{display:block;margin:12px 0}svg text{font-family:"Microsoft YaHei",Arial,sans-serif;font-size:12px;fill:#405c6f}
+ol{margin:12px 0;padding-left:22px}li{margin:8px 0}li::marker{color:#08796d;font-weight:bold}
+@media print{article{margin:0}html{background:white}}
+
+table.small td,table.small th{padding:4.5px 5px}
+table.tight td,table.tight th{padding:4px 5px;font-size:12.25px}
+table .sep td{border-top:1.5px solid #6c8e9d}
+h1{font-size:26px}
+h2{font-size:16.5px;margin:15px 0 8px}
+p{font-size:14.2px;line-height:1.65;margin:9px 0}
+p.lead{margin-bottom:14px}
+aside{margin:14px 0;padding:11px 15px}
+svg{margin:9px 0}svg text{font-size:12px;fill:#314d60}
+.fine{font-size:12.55px}
+.note{background:#fff4eb;border-color:#ba5c24}
+.note b{color:#984718}
+article:not(:nth-child(2)):not(:last-child) h1{margin:15px 0 6px}
+article:not(:nth-child(2)):not(:last-child) aside{margin:11px 0;padding:9px 14px}
+table.tight td,table.tight th{padding:2.8px 4.8px}
+article:nth-child(6) p,article:nth-child(7) p{margin:6px 0}
+article:nth-child(6) .fine,article:nth-child(7) .fine{line-height:1.55}
+article:nth-child(6) aside{font-size:14px;line-height:1.55}
+article:nth-child(6) h2,article:nth-child(7) h2{margin:10px 0 6px}
+article:nth-child(6) svg,article:nth-child(7) svg{margin:5px 0}

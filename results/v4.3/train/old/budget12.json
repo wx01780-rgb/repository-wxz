@@ -1,0 +1,24 @@
+{
+  "primary": {
+    "feature": "old",
+    "seed": 42,
+    "episode": 12,
+    "updates": 48,
+    "J": 2.793112555049994,
+    "model": "ep12.pt",
+    "sha": "88f8ee181f9e76a13b9f3c6fcbe043377b09cbf62551494b3ef016ba3665d7c1",
+    "native": "ep12.npy",
+    "native_sha": "00be5e107ecaf61c08ef91682b9509104bb6608b7c6da4bfc34d10291cb7aaed"
+  },
+  "best": {
+    "feature": "old",
+    "seed": 42,
+    "episode": 12,
+    "updates": 48,
+    "J": 2.793112555049994,
+    "model": "ep12.pt",
+    "sha": "88f8ee181f9e76a13b9f3c6fcbe043377b09cbf62551494b3ef016ba3665d7c1",
+    "native": "ep12.npy",
+    "native_sha": "00be5e107ecaf61c08ef91682b9509104bb6608b7c6da4bfc34d10291cb7aaed"
+  }
+}

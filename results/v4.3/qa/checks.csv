@@ -1,0 +1,73 @@
+﻿test,expected,measured,unit,error,passed
+T1 nodes 2,6,6.0,,0.0,1
+T1 edges 2,5,5.0,,0.0,1
+T1 branches 2,2,2.0,,0.0,1
+T1 nodes 4,8,8.0,,0.0,1
+T1 edges 4,7,7.0,,0.0,1
+T1 branches 4,4,4.0,,0.0,1
+T2P nodes 2,6,6.0,,0.0,1
+T2P edges 2,6,6.0,,0.0,1
+T2P branches 2,2,2.0,,0.0,1
+T2P nodes 4,8,8.0,,0.0,1
+T2P edges 4,10,10.0,,0.0,1
+T2P branches 4,4,4.0,,0.0,1
+T2S nodes 0,3,3.0,,0.0,1
+T2S edges 0,2,2.0,,0.0,1
+T2S branches 0,0,0.0,,0.0,1
+T3 nodes 3,6,6.0,,0.0,1
+T3 edges 3,7,7.0,,0.0,1
+T3 branches 3,3,3.0,,0.0,1
+T3 nodes 5,8,8.0,,0.0,1
+T3 edges 5,11,11.0,,0.0,1
+T3 branches 5,5,5.0,,0.0,1
+capacity compute,20.5,20.5,,0.0,1
+same device,0,0.0,s,0.0,1
+end to other end,0.015,0.015000000000000003,s,3.469446951953614e-18,1
+end to cloud,0.04,0.04,s,0.0,1
+edge to edge,0.004,0.004,s,0.0,1
+edge to cloud,0.022,0.022,s,0.0,1
+no voluntary initial wait,1,1.0,,0.0,1
+invalid core,1,1.0,,0.0,1
+invalid job,1,1.0,,0.0,1
+repeat allocation rejected,1,1.0,,0.0,1
+upload,0.015,0.015000000000000001,s,1.734723475976807e-18,1
+tx in,0.015,0.015000000000000001,J,1.734723475976807e-18,1
+execute,0.02,0.020000000000000004,s,3.469446951953614e-18,1
+cpu,0.2,0.2,J,0.0,1
+feedback,0.0105,0.010500000000000002,s,1.734723475976807e-18,1
+tx out,0.021,0.021,J,0.0,1
+no early termination,0,0.0,,0.0,1
+round trip,0.0455,0.045500000000000006,s,6.938893903907228e-18,1
+total,0.236,0.23600000000000002,J,2.7755575615628914e-17,1
+cost,0.1382,0.13820000000000002,,2.7755575615628914e-17,1
+reward,-0.1382,-0.13820000000000002,,2.7755575615628914e-17,1
+drain,1,1.0,,0.0,1
+end rejects wait,1,1.0,,0.0,1
+changed source local,0.08,0.08,s,0.0,1
+local energy,0.24,0.24,J,0.0,1
+dependency,1,1.0,,0.0,1
+simultaneous completion,2,2.0,,0.0,1
+parallel max,0.02,0.020000000000000004,s,3.469446951953614e-18,1
+parallel energy,0.035,0.035,J,0.0,1
+in flight capacity,2,2.0,,0.0,1
+third rejected,1,1.0,,0.0,1
+nonpreemptive FIFO,0.035,0.035,s,0.0,1
+reservation extra,0.025,0.025,s,0.0,1
+voluntary wait,1,1.0,,0.0,1
+next event,0.035,0.035,s,0.0,1
+release one slot,1,1.0,,0.0,1
+same time arrival finish feedback,1,1.0,,0.0,1
+late ratio,1,1.0,,0.0,1
+late reward,-1.216,-1.2160000000000002,,2.220446049250313e-16,1
+exact deadline,0,0.0,,0.0,1
+empty advance,1,1.0,,0.0,1
+arrival jump,0.2,0.2,s,0.0,1
+EDF tie job and core,1,1.0,,0.0,1
+EFT tie job and core,1,1.0,,0.0,1
+no future leak 0,1,1.0,,0.0,1
+one hot length,17,17.0,,0.0,1
+kind,1,1.0,,0.0,1
+time normalization,0.1,0.10000000149011612,,1.4901161138336505e-09,1
+energy normalization,0.2,0.20000000298023224,,2.980232227667301e-09,1
+missing sentinel,-1,-1.0,,0.0,1
+no future leak 1,1,1.0,,0.0,1

@@ -1,0 +1,10 @@
+{
+  "states": 32,
+  "observation_bitwise": true,
+  "native_score_value_max": 3.2782554626464844e-07,
+  "packed_score_value_max": 1.7881393432617188e-07,
+  "gradient_max": 1.1920928955078125e-07,
+  "loss_max": 1.862645149230957e-08,
+  "four_updates_weight_max": 0.00024565309286117554,
+  "four_updates_weight_rms": 6.401643531717127e-06
+}

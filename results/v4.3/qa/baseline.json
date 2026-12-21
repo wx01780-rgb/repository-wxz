@@ -1,0 +1,44 @@
+{
+  "frozen_head": "e1d1f4146b93287a9d40f6ea72ae17e3d3dbf0b3",
+  "tag": "v4.2-frozen-before-v4.3",
+  "restored_files": 1082,
+  "public_source": "d9f6e2c6f5fa337671060d3537408957a654b377",
+  "seed": 42,
+  "n_inputs": 114,
+  "train_episodes": 12,
+  "optimizer_steps": 48,
+  "actions": 62622,
+  "validation": {
+    "0": 3.0477557594729796,
+    "4": 2.998227204436962,
+    "8": 2.8593379713777476,
+    "12": 2.793112555049994
+  },
+  "model_hashes": {
+    "0": "e628fae1ac0418dc6c5644a0fdf29d57bf85418b6496b3c05bb68493a6be1905",
+    "4": "a3780ca716f8c12ebecbd1e45280e505034424d71c2a552488eaed5985e6395f",
+    "8": "3585e0e4e719385f242ad1823200baf4d1da065b9e99bc6ddd446b239d27f4dd",
+    "12": "df03cd9ef01fd766691f94bdcec4c6b652648032e1107515951ff2c5b383f222"
+  },
+  "protocol_sha": "251dd7235342a1ac4ec7027249453ea89293444a4a31075c3d63da13f7aa3d94",
+  "input_list_sha": "b67dccd3f42d2df44b97efa3d6394e88578364d13ba46f03264e53612d9b3057",
+  "history_sha": "fdd9337d4f7dd095f397c28dbc7c1dcab6998fd4536720ae52529c37963fd077",
+  "code_sha": {
+    "v41/engine.py": "582427dbfb2b80b43fb86d06b025b8d48e637fd15eac5eb926f983fd4fcaf547",
+    "v41/workload.py": "ed399f32944a0d6c7f1f516c2eb42ec5bff774486d0c23fb2b4f22953ca36a33",
+    "v41/state.py": "ed3e801f32f2c698389c232a66645c690e68a31aa38aa43d6c77de3e9776ed27",
+    "v41/settings.json": "ee7283d3eb86a77a10efb7d1a93a20d32511d82437641bc6d8c3ed2752999791",
+    "dual/bridge.py": "8e5988ad6ee9c4b721648fede9f0af69ddb787c9705997f4451f04f7cdb73b16",
+    "dual/fast.c": "7ae1b3dadd326f7993a31f8a7d5abccc5370839764cb55a43b1f091840e93665",
+    "dual/fit.py": "64ac449610384a5e38c325c72367733a7fcd9ab33634fd6c40ce174d9f6a5b86",
+    "dual/learn.py": "c1866467807c3d3839cc5a30bcaeb8b126e1dd5cafeaef5a0a29554a68667571",
+    "v31/variants.py": "fd91869030bb6e2670da2540da6ff2abaa428b8ddab6cde47009c451d6305436",
+    "v42/probe.py": "d89dfc0353bc1381f0a7fc867389570ac15296b8c8d2b4b9f7cb80cb688e3b9f"
+  },
+  "backup_sha256": {
+    "v42-before-v43.bundle": "93583b23511ddf485f440767e32792a2ca3f7298d1039b8ff7c8f3711c0ac60d",
+    "public-before-v43.bundle": "4c3567f9b1c76e189d1cde31a1b50a4672711bf15edfd42c4e0b36fa7085e085",
+    "V42_review.zip": "432ff1fb8f462e1550a2b54d765fa00cc0993a18f74dd9d0acf394c1cacbb1b4",
+    "V42_full.zip": "2b1eadf4330827b56edddde1fd4725b54cf086d11239e5dbcffae00dc3a6ad9a"
+  }
+}

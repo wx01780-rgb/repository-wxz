@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-21T13:13:26.696506+08:00",
+  "seed": 42,
+  "feature": "relative",
+  "torch": "2.8.0+cpu",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "commit": "c4c18edd55f6abbd0ca93e59d2199a63c2b872e4",
+  "protocol": "d9bcec83ac7e92139e627436f4669ba4180b76a576f73d0071151ddf03c2fb5f"
+}
