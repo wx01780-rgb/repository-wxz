@@ -1,0 +1,6 @@
+# Python 3.12.14. Logs, environment and physical replay require only NumPy.
+numpy==2.3.5
+# PyTorch and SciPy for fitting, loading the legacy code and PyTorch crosschecks
+scipy==1.16.3
+torch==2.8.0
+# Optional for native DLL rebuild: ziglang==0.13.0

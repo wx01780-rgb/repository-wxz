@@ -1,0 +1,60 @@
+{
+  "version": "V4.1-dual",
+  "frozen": "92aa84f70c276f5f467d6fe787b1528a535ceb22",
+  "params": "af126896a11072efe6a408842784a38f47453471afbde5d6c19aa0cee8ccb448",
+  "policy": "V3.1 E2, joint, explicit waiting scalar, random initialization",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "instance_seed": 42,
+  "training": "S0, on-policy complete windows, full gradient accumulated across chunks",
+  "train": [
+    2000,
+    2011
+  ],
+  "validation": [
+    3000,
+    3005
+  ],
+  "checkpoints": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "select": "minimum mean window J among noninitial checkpoints per seed; earliest tie",
+  "test": [
+    4000,
+    4023
+  ],
+  "scenarios": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gamma": 1,
+  "lr": 0.0002,
+  "epochs": 4,
+  "gae": 0.98,
+  "clip": 0.2,
+  "entropy": 0.01,
+  "value": 0.5,
+  "arms": {
+    "1": "joint E2 argmax",
+    "2": "EDF task and earliest finish core",
+    "3": "EDF task and within-task E2 argmax",
+    "4": "task of E2 joint argmax and earliest finish core"
+  },
+  "wait": "when no valid assignment",
+  "pairs": [
+    "1-4",
+    "3-2",
+    "1-3",
+    "4-2"
+  ],
+  "metrics": "window-paired; task finish from ready; deadline proxy parent absolute deadline; job ends after feedback; pooled per-type",
+  "scope": "finite-budget diagnostic; no convergence assumption"
+}

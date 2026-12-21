@@ -1,0 +1,120 @@
+{
+  "name": "aircraft-compute-v4.0",
+  "source": "v31/runs/E2/update_2000.pt",
+  "sha": "4423ab975ae27c7ae1628c2166a02e32e5db104c78059972523849aedc9e536f",
+  "seed": 42,
+  "episodes": 96,
+  "epochs": 4,
+  "lr": 0.0002,
+  "gamma": 1,
+  "gae": 0.98,
+  "clip": 0.2,
+  "entropy": 0.01,
+  "value": 0.5,
+  "validate_at": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "split": {
+    "train": [
+      610000,
+      96
+    ],
+    "val": [
+      620000,
+      6
+    ],
+    "test": [
+      630000,
+      24
+    ]
+  },
+  "sites": [
+    "线边仓储与配送",
+    "组件柔性装配",
+    "部件定位与对接",
+    "结构总装",
+    "光控与质量测试"
+  ],
+  "profile": {
+    "T1": {
+      "name": "多源感知融合",
+      "site": 2,
+      "entry_MB": 0.8,
+      "reply_MB": 0.04
+    },
+    "T2": {
+      "name": "视觉检测",
+      "site": 1,
+      "entry_MB": 4,
+      "reply_MB": 0.1
+    },
+    "T3": {
+      "name": "测量解算",
+      "site": 4,
+      "entry_MB": 3,
+      "reply_MB": 0.12
+    },
+    "T4": {
+      "name": "物流与协同决策",
+      "site": 0,
+      "entry_MB": 0.3,
+      "reply_MB": 0.05
+    },
+    "T5": {
+      "name": "装配分析仿真",
+      "site": 3,
+      "entry_MB": 2,
+      "reply_MB": 0.5
+    }
+  },
+  "scenarios": {
+    "S0": {
+      "name": "五类并发基准"
+    },
+    "S1": {
+      "name": "紧时限",
+      "ddl": 0.65
+    },
+    "S2": {
+      "name": "密集释放",
+      "period": 0.4
+    },
+    "S3": {
+      "name": "链路降速",
+      "rate_factor": 0.5
+    },
+    "S4": {
+      "name": "双倍业务",
+      "mix": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "S5": {
+      "name": "端侧限制增多",
+      "restrict": 0.4
+    },
+    "S6": {
+      "name": "仅空闲核",
+      "capacity": 1
+    }
+  },
+  "arms": [
+    "ADAPT",
+    "PLAIN",
+    "NO_WAIT",
+    "COLD"
+  ],
+  "baselines": [
+    "FROZEN",
+    "EDF",
+    "EFT"
+  ]
+}

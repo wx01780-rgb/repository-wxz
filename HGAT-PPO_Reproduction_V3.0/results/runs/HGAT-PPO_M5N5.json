@@ -1,0 +1,146 @@
+{
+  "commit": "0bd1fbac44e6c222b62207ff5593b754cf7cbc97",
+  "branch": "reproduction/hgat-ppo-v3.0",
+  "config": "configs/paper.json",
+  "config_sha": "34e0b581beb8fae587665ba1d4a151d3d609feb44146060f278e20b557b120a6",
+  "graph_sha": "34c8d607b563b1df4e4f2fd11c8430c301af6675f81cb36d2c2e8237f7f92fee",
+  "tests": "results/acceptance/tests_20261218_112554.txt",
+  "command": "python -m source.run --workers 7",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "torch": "2.8.0+cpu",
+  "scipy": "1.16.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cpu",
+  "torch_threads": 1,
+  "hashseed": "42",
+  "method": "HGAT-PPO",
+  "scale": [
+    5,
+    5
+  ],
+  "start": "2026-12-18T11:25:59.463843+08:00",
+  "seed": 42,
+  "training": "results/training/HGAT-PPO_M5N5",
+  "weights": "checkpoints/HGAT-PPO_M5N5",
+  "raw": "results/raw/HGAT-PPO_M5N5",
+  "parameters": 10210,
+  "checkpoints": [
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_0000.pt",
+      "743bd28356be91b9e6502f7bec1c9e13d1b8d73ada8d3cad6f70e5eadbad7131"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_0200.pt",
+      "0c3e51b4210aca2643b0483e8ff46d232ddb4f61bfbb172763bc7a8180155f59"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_0400.pt",
+      "87bfd2c03605f68db57077d6b48142023a81e63867ef9b011198c79c7a7b0eb6"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_0600.pt",
+      "0d683fba15e69d04c8acef7e76f47d4dcd137b4824181c7ce19de004d4e59b1d"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_0800.pt",
+      "6a897bcb7353814d87fdb914f4703eb7263ff446bdfbbb96ce0a3376371dbbaa"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_1000.pt",
+      "5c0fc5b7e2439af1d1b1f03522bf27bdb27bccc69bd41b0b427523d8d905d4aa"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_1200.pt",
+      "5787efef72a5f23c2be917b35e09174acbc295581b7e4ad4ff2f94083b88b020"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_1400.pt",
+      "6aefb6756b460737df05b8e99511e81d955d56107df58fd055b4fc9b3fc485a8"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_1600.pt",
+      "da474a409b4c90423ab5f58cabd7c32e17c6fd8af4cacb6bc2b9c02cd02ab444"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_1800.pt",
+      "6e4e3e42734d991154464f70e97d057a234175db2d6203e45f5e83aa77068e0c"
+    ],
+    [
+      "checkpoints/HGAT-PPO_M5N5/update_2000.pt",
+      "047e627a3dadffe74e137b72bb769ad9d75d7d652bf5e3f76400fbf5c9ae122f"
+    ]
+  ],
+  "validation": [
+    [
+      0,
+      205.36132853256422
+    ],
+    [
+      200,
+      59.14083451496542
+    ],
+    [
+      400,
+      55.392181452097056
+    ],
+    [
+      600,
+      54.51807684206817
+    ],
+    [
+      800,
+      54.59116271870814
+    ],
+    [
+      1000,
+      55.2445097105111
+    ],
+    [
+      1200,
+      54.464414198469264
+    ],
+    [
+      1400,
+      55.06136783485617
+    ],
+    [
+      1600,
+      53.89008856290674
+    ],
+    [
+      1800,
+      53.77584833668899
+    ],
+    [
+      2000,
+      56.01886814605658
+    ]
+  ],
+  "selected": "checkpoints/HGAT-PPO_M5N5/update_1800.pt",
+  "selected_updates": 1800,
+  "episodes": 500,
+  "updates": 2000,
+  "train_wall_s": 336.93383890000405,
+  "replayed": true,
+  "end": "2026-12-18T11:34:45.653433+08:00",
+  "status": "complete",
+  "test_cost": {
+    "M5N5": 53.50450242956003,
+    "data2": 55.7792361737726,
+    "data4": 58.54999651669502,
+    "data8": 59.83629607890888,
+    "cpu0.5": 27.331290181098655,
+    "cpu2": 106.79246721406753,
+    "cpu4": 212.2474559588067,
+    "topo2": 54.520594010528235,
+    "topo3": 61.38666236052543,
+    "topo4": 53.82654847328592,
+    "M3N5": 32.982442990354905,
+    "M5N7": 53.14142224926256,
+    "M10N5": 109.13227832082472,
+    "M10N10": 107.18526171700015,
+    "M20N5": 219.4982285268572,
+    "M20N10": 213.16520936562893
+  }
+}

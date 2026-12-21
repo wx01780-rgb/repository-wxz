@@ -1,0 +1,2 @@
+# CPython 3.12.14, no GPU or training packages needed.
+numpy==2.3.5

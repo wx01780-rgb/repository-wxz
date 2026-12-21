@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/HGAT_V42/
+/HGAT_Dual41/
+/v41/spec/
+/local_hand/
+/local_quick/
+/replayed/
+/recalculated/
+*.zip
+*.bundle
+*.pt
+*.dll
+*.npz

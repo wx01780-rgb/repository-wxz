@@ -1,0 +1,30 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#e9f1f2;color:#263e51;font:15px/1.7 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{position:relative;width:210mm;height:297mm;padding:13mm 15mm;background:white;break-after:page;margin:15px auto}article:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;color:#066c65;font-size:12px;font-weight:bold;align-items:center}
+header{border-top:4px solid #097870;padding-top:10px}
+footer{position:absolute;bottom:10mm;left:15mm;right:15mm;color:#537083;font-size:11.5px;border-top:1px solid #c2d4d6;padding-top:7px;font-weight:400}
+h1,h2,strong,b{color:#143852}
+h1{font-size:28px;line-height:1.28;margin:22px 0 9px}
+h2{font-size:17px;margin:19px 0 9px}
+p{margin:12px 0}.note,.lead{color:#516b7b}.lead{margin:0 0 18px}.note{font-size:13px;line-height:1.6}
+section,aside{padding:14px 17px;margin:18px 0;border-left:4px solid #08756d;background:#eef7f5}
+section strong{font-size:22px}section p{margin:6px 0 0}
+aside strong{display:block;margin-bottom:4px;color:#08756d}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.52}
+table.small{font-size:12.4px}td,th{padding:6px 5px;border-bottom:1px solid #d4dfe3;text-align:right;white-space:nowrap}
+th{color:white;background:#163957;font-weight:500}td:first-child,th:first-child{text-align:left;padding-left:8px}
+tr:nth-child(even) td{background:#f1f6f8}
+.tight{font-size:12px}.tight td{padding:4.6px 5px}.tight td:nth-child(4){color:#067167;font-weight:700}.tight td:last-child{font-size:11px}
+.chart{margin:10px 0}
+.line{display:flex;height:38px;align-items:center;font-size:14px}
+.line span{width:88px}.line b{width:151px;text-align:right}.tracks{flex:1}
+.track{background:#e8eef0;height:10px;margin:3px 0}.track i{display:block;height:100%}
+.c0{background:#08756d}.c1{background:#3a688f}
+article:first-child .line{height:49px}
+article:nth-child(2) td,article:nth-child(3) td{padding-block:4.6px}
+article:nth-child(6) .tight td{padding-block:3.2px}
+article:nth-child(7) .tight td{padding-block:2.1px}
+article:nth-child(7) .note{margin:7px 0}
+@media print{body{background:white}article{margin:0}}
