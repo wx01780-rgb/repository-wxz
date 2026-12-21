@@ -1,0 +1,25 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:14px;color:#193548;line-height:1.65;print-color-adjust:exact;-webkit-print-color-adjust:exact;background:#e8f0f2;font-variant-numeric:tabular-nums}
+body{margin:0}article{position:relative;width:210mm;height:297mm;margin:12px auto;background:white;break-after:page;padding:13mm 15mm}
+article:last-of-type{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;color:#087265;border-top:4px solid #087265;font-size:12px;padding-top:9px}
+footer{position:absolute;left:15mm;right:15mm;bottom:10mm;border-top:1px solid #bfd1d3;font-size:11.5px;color:#4d6576}
+h1{font-size:26px;line-height:1.38;margin:18px 0 9px}h2{font-size:16px;margin:15px 0 7px;color:#133d54}
+p{margin:9px 0}.lead{font-size:15px;color:#496575;margin:0 0 14px}.fine{font-size:12.4px;color:#445f70;line-height:1.62}
+aside{border-left:4px solid #087265;background:#e9f6f3;margin:14px 0;padding:10px 14px}
+aside b{display:block;color:#087265;line-height:1.45;font-size:15px;margin-bottom:4px}
+.warm{border-color:#ba5e2d;background:#fff4e9}.warm b{color:#944119}
+table{width:100%;border-collapse:collapse;line-height:1.48;font-size:12.8px}
+td,th{text-align:right;border-bottom:1px solid #d5e1e4;padding:5px;white-space:nowrap}
+td:first-child,th:first-child{text-align:left;padding-left:8px}
+th{background:#193d58;color:white;font-weight:500}
+tbody tr:nth-child(even){background:#f1f6f8}.sep td{border-top:1.7px solid #7a92a4}
+.dense td,.dense th{font-size:12px;padding:3.4px 5px}
+svg{display:block;margin:16px 0}
+article:nth-child(3) .dense td,article:nth-child(6) .dense td{padding:2.2px 5px}
+article:nth-child(4) td,article:nth-child(5) td,article:nth-child(8) td{padding:3.1px 5px}
+article:nth-child(5) p,article:nth-child(4) p{margin:7px 0}
+article:nth-child(5) h2,article:nth-child(4) h2{margin:12px 0 6px}
+article:nth-child(11) p{line-height:1.73}
+@media print{html{background:white}article{margin:0}}

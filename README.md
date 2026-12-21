@@ -1,6 +1,24 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
-当前版本为 **V4.3 资源状态特征与训练充分性验证**。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
+当前版本为 **V4.4 任务—资源匹配能力专项诊断**。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
+
+[在线阅读报告](results/v4.4/report.md) · [PDF 报告](results/v4.4/report.pdf) · [实验数据和案例](results/v4.4/README.md) · [诊断源码](v44/) · [发布页](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v4.4)
+
+在 V4.3 C 组的 96 个相同测试输入上，低负载与基准负载的主要改善空间来自跨设备匹配，高负载两类决策共同制约，过载时任务排序贡献更大。单步改派让目标业务受益时，整窗成本仍可能增加。结论限于种子 42 和指定规则。
+
+| V4.4 交付项目 | 位置与状态 |
+|---|---|
+| 完成状态 | 384 条四组对照、339 条干预轨迹均已重放。5,705 个状态完成评分核对，6 组案例附完整动作记录 |
+| 实验分支与 Commit | 本地 `experiments/v4.4-task-resource` · `f73ca506c172f266ec4bf0ad3ff2b4688ae8b955` |
+| GitHub 分支与标签 | [main](https://github.com/wx01780-rgb/repository-wxz/tree/main) · [hgat-ppo-v4.4](https://github.com/wx01780-rgb/repository-wxz/tree/hgat-ppo-v4.4) |
+| 源码与复核 | [执行配置](v44/protocol.json) · [对照](v44/rollout44.py) · [单步干预](v44/branch44.py) · [图与 Actor](v44/graph44.py) · [统计](v44/stats44.py) · [复核说明](v44/README.md) |
+| 训练与模型 | 无新增训练，冻结 V4.3 C 组第 48 窗末权重 · [训练日志](results/v4.3/train/old/history.csv) · [验证日志](results/v4.3/train/old/validation.csv) |
+| 数据与案例 | [成本和指标](results/v4.4/tables/summary.csv) · [配对与区间](results/v4.4/tables/effects.csv) · [任务与核心选择](results/v4.4/tables/choices.csv) · [干预记录](results/v4.4/tables/single.csv) · [案例](results/v4.4/tables/cases.csv) |
+| 下载与校验 | [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.4/HGAT-PPO_V4.4_full.zip) · [轻量复核包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.4/HGAT-PPO_V4.4_review.zip) · [压缩包 SHA-256](HGAT-PPO_V4.4_SHA256.txt) · [在线文件校验表](results/v4.4/SHA256SUMS.txt) |
+
+在仓库根目录运行 `python v44/review44.py results/v4.4` 即可用 Python 3.12 标准库复核在线数据。完整重跑需要从 V4.2 复核包恢复两份原始规格文档，详见 [复算步骤](v44/README.md)。
+
+## V4.3 资源状态特征与训练充分性验证
 
 [在线阅读报告](results/v4.3/report.md) · [PDF](results/v4.3/report.pdf) · [实验数据索引](results/v4.3/README.md) · [源代码与复核说明](v43/README.md) · [GitHub Releases](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v4.3)
 

@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "base": "50a1d765c315bc0e4684044ae7686a1744b7c9ca",
+  "policy": "old",
+  "episode": 48,
+  "updates": 192,
+  "weights": "279542144b5a784ac9bbfaa344e367244c768d26119f644da14ff9ff798ea993",
+  "flat": "d789f9b70c09cf66c9055bb0714d0137ac94e189218f6efad83676add59f1b98",
+  "dll": "a015b0a3a0c3e61df0516c2062b98c45a2788fa1d0f0923d2e5172d2eac8d761",
+  "scenarios": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "inputs": "4000..4023 inclusive per scenario",
+  "arms": {
+    "G1": "C joint ranking",
+    "G2": "EDF + EFT",
+    "G3": "EDF then C on that task",
+    "G4": "C original task then EFT"
+  },
+  "primary": "Window mean cost J. Lower is better. Pair on input within each scenario.",
+  "bootstrap": 10000,
+  "eps": 1e-9,
+  "one_step": {
+    "R": "fastest busy strictly earlier than any idle, selected idle; same task to EFT",
+    "I": "selected idle; another idle is globally earliest and strictly earlier; same task to EFT",
+    "U": "replace chosen job by strictly earlier deadline job (EDF) on same core",
+    "P": "same job and core, strictly longest remaining computation path among its ready nodes"
+  },
+  "sampling": "Per window and stratum one uniform opportunity with seed 42 if present. No replacement of the original trajectory. Revert to C immediately. Report selection counts; do not pool strata as population effects.",
+  "probe": "C states only. Uniform up to 24 per window among >1 core, and up to 8 per window each for urgent, sibling and busy-first eligible states (union logged, separate strata). No gradients or policy input changes."
+}
