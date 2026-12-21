@@ -9,10 +9,12 @@
 | 完成状态 | 已完成 96 个训练窗口、384 条测试轨迹及回放。单精度压力测试有一项超限，见报告第 10 节 |
 | 实验分支与 Commit | 本地 `experiments/v4.3-resource-budget` · `50a1d765c315bc0e4684044ae7686a1744b7c9ca` |
 | GitHub 分支与标签 | [main](https://github.com/wx01780-rgb/repository-wxz/tree/main) · [hgat-ppo-v4.3](https://github.com/wx01780-rgb/repository-wxz/tree/hgat-ppo-v4.3) |
+| GitHub 实验内容 Commit | [9fff69bd3e1585dfc5eed4892c70224750cbece0](https://github.com/wx01780-rgb/repository-wxz/commit/9fff69bd3e1585dfc5eed4892c70224750cbece0) · 含源码、报告与数据，后续索引提交补充本行和 Git 备份信息 |
 | 实验代码与配置 | [v43](v43/) · [批准方案](v43/approval/审批方案.md) · [执行配置](results/v4.3/analysis/executed.json) · [统计脚本](v43/statistics43.py) |
 | 数据与日志 | [评价指标](results/v4.3/analysis/summary.csv) · [配对分析](results/v4.3/analysis/effects.csv) · [原特征日志](results/v4.3/train/old/history.csv) · [新特征日志](results/v4.3/train/relative/history.csv) |
 | 报告与在线文件 | [results/v4.3](results/v4.3/) · [文件校验表](results/v4.3/SHA256SUMS.txt) |
 | 下载与校验 | [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_full.zip) · [轻量复核包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_review.zip) · [SHA-256](HGAT-PPO_V4.3_SHA256.txt) |
+| Git 历史备份 | [交付仓库 main 截至 9fff69b](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_git.zip) · [三个压缩包的 SHA-256](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v4.3/HGAT-PPO_V4.3_SHA256.txt) |
 
 固定训练种子 42。原特征、12 窗训练的 A 组在基准场景的综合成本为 2.867，延长至 48 窗的 C 组为 1.026，在四种负载下均取得最低平均成本。新特征的短预算收益随负载变化，延长训练后四种负载的平均成本均高于 C。单种子结果不代表跨初始化的稳定性。复核记录保留单精度压力测试中一项略高于预定阈值的差异。
 
