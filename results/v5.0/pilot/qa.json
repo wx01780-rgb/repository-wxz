@@ -1,0 +1,51 @@
+{
+  "version": "V5.0-pilot",
+  "baseline_windows": 8,
+  "matched_actions": 49262,
+  "no_intervention_event_replays": 8,
+  "states": 32,
+  "branches": 357,
+  "trajectories": 365,
+  "checked_assignments": 2171462,
+  "restored_decisions": 731896,
+  "distinct_inputs": 8,
+  "peak_occupancy": 2,
+  "archive_bytes": 91029709,
+  "max_cost_check_error": 1.4210854715202004e-14,
+  "max_reward_error": 1.3642420526593924e-12,
+  "errors": {
+    "illegal": 0,
+    "dependency": 0,
+    "overlap": 0,
+    "capacity": 0,
+    "unfinished": 0,
+    "nonfinite": 0
+  },
+  "all_drained": true,
+  "failures": 0,
+  "holdout_runs": 0,
+  "verify_s": 22.52658249999513,
+  "verify_workers": 6,
+  "smoke": {
+    "pass": true,
+    "states": 4,
+    "branches": 48,
+    "workers": 4,
+    "wall_s": 5.745110099989688
+  },
+  "remaining": {
+    "pass": true,
+    "states": 28,
+    "branches": 309,
+    "workers": 6,
+    "wall_s": 24.253220000013243
+  },
+  "historical_means": {
+    "S0": 0.68984715514437,
+    "S1": 0.6198877408585183,
+    "S2": 1.4738349490692044,
+    "S3": 2.916331705710134
+  },
+  "policy": "frozen engine.choose(EDF) with EFT, never an HGAT continuation",
+  "passed": true
+}

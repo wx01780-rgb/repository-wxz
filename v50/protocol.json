@@ -1,0 +1,113 @@
+{
+  "version": "V5.0-pilot",
+  "seed": 42,
+  "loads": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "windows": [
+    "S0_4000",
+    "S0_4001",
+    "S1_4000",
+    "S1_4001",
+    "S2_4000",
+    "S2_4001",
+    "S3_4000",
+    "S3_4001"
+  ],
+  "max_states_per_window": 4,
+  "max_alternatives": 12,
+  "group_target": 4,
+  "max_branches": 384,
+  "tolerance": 1e-09,
+  "lab_branch": "experiments/v5.0-edf-eft-pilot",
+  "lab_base": "f73ca506c172f266ec4bf0ad3ff2b4688ae8b955",
+  "github_tag": "hgat-ppo-v4.4",
+  "github_commit": "1ea3b716a76dde8a1c9bcc630076ae15c11e17b5",
+  "assignment_sha256": "cf7c710853d95a2891c5d10c60d6a60d6ded2f6a856c11041c7e6592001ea11a",
+  "specification": "af126896a11072efe6a408842784a38f47453471afbde5d6c19aa0cee8ccb448",
+  "sources": {
+    "v41/engine.py": "582427dbfb2b80b43fb86d06b025b8d48e637fd15eac5eb926f983fd4fcaf547",
+    "v41/independent.py": "87e07b0e5ea2848752af9679e721dc34081583300d40317edc5035b0d2073cc2",
+    "v41/workload.py": "ed399f32944a0d6c7f1f516c2eb42ec5bff774486d0c23fb2b4f22953ca36a33",
+    "v41/settings.json": "ee7283d3eb86a77a10efb7d1a93a20d32511d82437641bc6d8c3ed2752999791",
+    "v41/files.py": "d4e07a39483c63b4a26eb163727cd04b7a864903c204fe0dac7f826e39f79213",
+    "v41/state.py": "ed3e801f32f2c698389c232a66645c690e68a31aa38aa43d6c77de3e9776ed27",
+    "v43/study.py": "02c802a1d7566cfd1652b1079bd3bd358fa47535a231190cffc6a6fdeee5a707",
+    "v44/common44.py": "fd9e3a3569cb7166a619902056fc408654a53beef3f11da30735db360070267a",
+    "dual/test_dual.py": "b82f320e073e8381bd9604d0b9750ee7debc4e9d48e8fed5a1f5d36a8842f173",
+    "dual/bridge.py": "8e5988ad6ee9c4b721648fede9f0af69ddb787c9705997f4451f04f7cdb73b16",
+    "dual/protocol.json": "251dd7235342a1ac4ec7027249453ea89293444a4a31075c3d63da13f7aa3d94",
+    "v44/protocol.json": "31942926e4a9c6bbb2bd89a072e71b5fe2ecd371f86a65a2a2c2e0b79cd68950",
+    "v43/restore_specs.py": "68b12dcffac414208c33575e624b308e2510ec1de5bc7529fa48cd964850cd6a"
+  },
+  "frozen": {
+    "audit.csv": "4cf1a629717eaad2a3ae7e6820c21bcbccc61c99f10de8414327237e61080866",
+    "G2/S0_4000/jobs.csv.gz": "292af283df2cac7b7bc079df4333d48ddb4beabcc3adf51fe14dff5ab3cb93aa",
+    "G2/S0_4000/trace.npz": "4cac5fecc39ce5e1c6a32fae15859c6c32b2760227b956af3ce55405361274d4",
+    "G2/S0_4001/jobs.csv.gz": "8d7dbd5a47f9a2c280e67bd4d2667aa31cf920d74f4d85e56e68e1cfcf1cea67",
+    "G2/S0_4001/trace.npz": "8b8357329d9c158adfce151fc7d11fa64320df2e0d75487c5c5585eb4fa54a6d",
+    "G2/S1_4000/jobs.csv.gz": "02a1664d0238c12fc1b679ab860408961c3485da61e89a612589fae4e9bafc3f",
+    "G2/S1_4000/trace.npz": "b62c756de2d7872ad72795d50a2add0efcee5822467ef6f8b6fc6e9015e95d9e",
+    "G2/S1_4001/jobs.csv.gz": "922ba9589e951205d3797b9e8fc98866bc928075d697742a87ae8e557db2aae6",
+    "G2/S1_4001/trace.npz": "bc1fe61b45dfc94d6ebf6d95ebc0f59f689d79952318c5a0065be4425afebf32",
+    "G2/S2_4000/jobs.csv.gz": "bd8214d0ac55f6cf3be6dc128c3df68476225a87f18ea083e3c6774213db5ea1",
+    "G2/S2_4000/trace.npz": "fd6059391a5bc1b7d9d45430aa5d78417ad4507a22b4713fc000516be5009abd",
+    "G2/S2_4001/jobs.csv.gz": "676d9c8c5da4b4b302d765ddde4c4ade339822f7059caf23a4fec510104af790",
+    "G2/S2_4001/trace.npz": "9c38da0ee0fe08502ad726e30c4fefa78982a854e7ca6c5aec92d247282b5622",
+    "G2/S3_4000/jobs.csv.gz": "98c5517022e47ea586f783ff266c42b487f8d8a7c804fcfc0484c3413636fd16",
+    "G2/S3_4000/trace.npz": "1b076ecd1cd159e5bb47edeee1070960c3589d20692e8a328b2d99818ff08a73",
+    "G2/S3_4001/jobs.csv.gz": "c0b97de4b0cfc51decfbc09cdc6163640d5a622f76b2bda743e0717c63fe410e",
+    "G2/S3_4001/trace.npz": "fc659da012b0b490bc4651a699b58169c12cf8249f8ffd0b9516c1471ce2b277",
+    "inputs/S0_4000.json.gz": "494e6afea5089fb1a42ab52a84572ad5d24367f26c9e9c4b4b004e0022cdbf18",
+    "inputs/S0_4001.json.gz": "b4c37644da077bd6e1c76a3924e6c32ef3e0afa60dd05d53c01cf6789dd48179",
+    "inputs/S1_4000.json.gz": "4f01c24489e3351a51166f5a769fb34bc9ce72b86bbf75d11d3236c230f4603e",
+    "inputs/S1_4001.json.gz": "6bdb70be493de3a99c0dedb4d057adbb62855fb3c72dc586057203cf81e9c215",
+    "inputs/S2_4000.json.gz": "af150d624d4016bbf18057d65ac9a4ccb64dab06bb39a7da2ba5968072c99c4f",
+    "inputs/S2_4001.json.gz": "6966b017c8c199f6204e6cb51c3b6f492579be33e2b19d98391f026bebb9b8f3",
+    "inputs/S3_4000.json.gz": "dc021b916a8fcaf46d9aa90fa273a6e1ab6ac76bbebc1d555ca57b2c0fb148b7",
+    "inputs/S3_4001.json.gz": "72056037a33d18ecb98b59ab62060298e413288b43ff396813e870f002f52c90",
+    "inputs.csv": "b67dccd3f42d2df44b97efa3d6394e88578364d13ba46f03264e53612d9b3057",
+    "windows.csv": "22bd4445c41c7919c385f4d43a50cd960a434139b82018dda4572c3de56ef9ad"
+  },
+  "reserve": {
+    "index": [
+      5000,
+      5023
+    ],
+    "n": 96,
+    "history": {
+      "HGAT_Dual41/inputs.csv": {
+        "size": 114,
+        "sha256": "b67dccd3f42d2df44b97efa3d6394e88578364d13ba46f03264e53612d9b3057"
+      },
+      "HGAT_V43/inputs.csv": {
+        "size": 114,
+        "sha256": "b67dccd3f42d2df44b97efa3d6394e88578364d13ba46f03264e53612d9b3057"
+      },
+      "HGAT_V44/frozen/inputs.csv": {
+        "size": 114,
+        "sha256": "b67dccd3f42d2df44b97efa3d6394e88578364d13ba46f03264e53612d9b3057"
+      },
+      "HGAT_V44/tables/windows.csv": {
+        "size": 96,
+        "sha256": "22bd4445c41c7919c385f4d43a50cd960a434139b82018dda4572c3de56ef9ad"
+      },
+      "V4.1 dynamic": {
+        "size": 120,
+        "first": "S0_0000",
+        "last": "S3_0029"
+      }
+    },
+    "intersection": 0,
+    "generated": false,
+    "inspected": false,
+    "mechanism": "unchanged workload.generate(load,index), PCG64 SeedSequence([42,load,index,src,k,stream])"
+  },
+  "sampling": "Strata B (both), T (task only), R (resource only), F (forced, excluded). Round robin B,T,R to 4. Within each stratum cycle occupied EDF kind x time cells (<10/3, <20/3, <10, drain) uniformly without replacement per round, then choose one uniform unused state per chosen cell. Inclusion probability = expected cell quota / population.",
+  "alternatives": "T changes task and uses its EFT, R changes core only, J changes both IDs. T and J can overlap. Each list interleaves (T: deadline,slack,EFT,random; R: finish,energy,queue,random; J: slack,energy,finish,random). First try one valid factorial on B (earliest alternative with EFT equal to base core, first R, their cross). Fill 4 membership slots per group then cycle T,R,J to 12 unique or exhaustive. Tie by job,node,core. Independent PCG64 [42,load,window,1 or 2,step].",
+  "evaluation": "One substitution only, restore frozen EDF+EFT to terminal. DeltaJ=base-branch mean job J. target=dispatched alternative job. Other gain is a sum excluding target. Positive if >1e-9. Descriptive only, cluster=window. No training. No active WAIT.",
+  "budget_status": "Pilot only. Exactly one selected state per load for smoke (first selected B if available in 4000), count its actions once. Full diagnostic and holdout are not authorized."
+}

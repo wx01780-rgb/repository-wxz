@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 202" width="680" height="202">
+<rect width="680" height="202" fill="#f2f7fa" rx="9"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#16384e">
+<text x="19" y="25">每种负载各抽 8 个状态</text>
+<rect x="297" y="14" width="12" height="12" rx="2" fill="#16786e"/>
+<text x="314" y="25">ΔJ > 0.01</text>
+<rect x="425" y="14" width="12" height="12" rx="2" fill="#a6d8d3"/>
+<text x="442" y="25">仅超过容差，至多 0.01</text>
+<rect x="592" y="14" width="12" height="12" rx="2" fill="#d4e0e9"/>
+<text x="609" y="25">无改善</text>
+<text x="19" y="60">S0  基准</text>
+<rect x="118" y="43" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="171" y="43" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="224" y="43" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="277" y="43" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="330" y="43" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="383" y="43" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<rect x="436" y="43" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<rect x="489" y="43" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<text x="560" y="60">0 个超过 0.01</text>
+<text x="19" y="99">S1  低负载</text>
+<rect x="118" y="82" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="171" y="82" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="224" y="82" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="277" y="82" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="330" y="82" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="383" y="82" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<rect x="436" y="82" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<rect x="489" y="82" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<text x="560" y="99">0 个超过 0.01</text>
+<text x="19" y="138">S2  高负载</text>
+<rect x="118" y="121" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="171" y="121" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="224" y="121" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="277" y="121" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="330" y="121" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="383" y="121" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="436" y="121" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="489" y="121" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<text x="560" y="138">4 个超过 0.01</text>
+<text x="19" y="177">S3  过载</text>
+<rect x="118" y="160" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="171" y="160" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="224" y="160" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="277" y="160" width="48" height="23" fill="#16786e" rx="3"/>
+<rect x="330" y="160" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="383" y="160" width="48" height="23" fill="#a6d8d3" rx="3"/>
+<rect x="436" y="160" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<rect x="489" y="160" width="48" height="23" fill="#d4e0e9" rx="3"/>
+<text x="560" y="177">4 个超过 0.01</text>
+</g></svg>

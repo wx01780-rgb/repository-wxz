@@ -1,0 +1,25 @@
+{
+  "smoke_states": [
+    "S0_4000_03356",
+    "S1_4000_01245",
+    "S2_4000_00707",
+    "S3_4000_01415"
+  ],
+  "states": 32,
+  "branches": 357,
+  "files": {
+    "protocol.json": "c8a3fb5de816f8b9567571bef4c8b8e7173353ec8102825ed14762cacf60024c",
+    "baseline.csv": "554016681f2b67bc584193557ed6e7122fd5ae004943b0ccba52c327cc2de0e5",
+    "states.csv": "de5260d9eabd220eba1d9afd663538b0e470ff7419f03dcc09c92bdb67e52f05",
+    "population.csv": "a7f46998874f3e52c46ffdf87ad78ba17d9e2c09c97fdf6ce0ac57c32e20d3bf",
+    "candidates.csv": "3199fdcecceee00bc57b8d290e7ab886dc2a6ec25adefcee27d3014f4949b527"
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "win32",
+  "architecture": "AMD64",
+  "programs": {
+    "design.py": "a703fe1e65a3c5f6bec0c4cae63f2d48e868207cce1ae5ccb16de9d3df295678",
+    "pilot.py": "ac88be3de38cc52a2660fc97b28e0f4d875a57ab5c493dbe8dc60795b7c07c5b"
+  }
+}
