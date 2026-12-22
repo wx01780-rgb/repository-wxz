@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="202" viewBox="0 0 680 202"><g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="202.00" rx="2" fill="#f3f7f9"/>
+<text x="16.00" y="24.00" fill="#133b55" text-anchor="start" font-size="15">决策自由度在不同负载下的分布</text>
+<rect x="358.00" y="12.00" width="10.00" height="10.00" rx="2" fill="#087569"/>
+<text x="373.00" y="22.00" fill="#133b55" text-anchor="start" font-size="12">仅任务</text>
+<rect x="436.00" y="12.00" width="10.00" height="10.00" rx="2" fill="#3e7099"/>
+<text x="451.00" y="22.00" fill="#133b55" text-anchor="start" font-size="12">仅资源</text>
+<rect x="514.00" y="12.00" width="10.00" height="10.00" rx="2" fill="#de9350"/>
+<text x="529.00" y="22.00" fill="#133b55" text-anchor="start" font-size="12">两者</text>
+<rect x="592.00" y="12.00" width="10.00" height="10.00" rx="2" fill="#a3adb6"/>
+<text x="607.00" y="22.00" fill="#133b55" text-anchor="start" font-size="12">唯一</text>
+<text x="15.00" y="59.00" fill="#133b55" text-anchor="start" font-size="13">S0</text>
+<rect x="58.00" y="43.00" width="0.16" height="22.00" rx="2" fill="#087569"/>
+<rect x="58.16" y="43.00" width="359.76" height="22.00" rx="2" fill="#3e7099"/>
+<text x="238.04" y="59.00" fill="#fff" text-anchor="middle" font-size="12">70.8%</text>
+<rect x="417.93" y="43.00" width="148.04" height="22.00" rx="2" fill="#de9350"/>
+<text x="491.94" y="59.00" fill="#133b55" text-anchor="middle" font-size="12">29.1%</text>
+<rect x="565.96" y="43.00" width="0.04" height="22.00" rx="2" fill="#a3adb6"/>
+<text x="660.00" y="59.00" fill="#133b55" text-anchor="end" font-size="13">124,562 次</text>
+<text x="15.00" y="97.00" fill="#133b55" text-anchor="start" font-size="13">S1</text>
+<rect x="58.00" y="81.00" width="0.00" height="22.00" rx="2" fill="#087569"/>
+<rect x="58.00" y="81.00" width="360.02" height="22.00" rx="2" fill="#3e7099"/>
+<text x="238.01" y="97.00" fill="#fff" text-anchor="middle" font-size="12">70.9%</text>
+<rect x="418.02" y="81.00" width="147.98" height="22.00" rx="2" fill="#de9350"/>
+<text x="492.01" y="97.00" fill="#133b55" text-anchor="middle" font-size="12">29.1%</text>
+<rect x="566.00" y="81.00" width="0.00" height="22.00" rx="2" fill="#a3adb6"/>
+<text x="660.00" y="97.00" fill="#133b55" text-anchor="end" font-size="13">62,381 次</text>
+<text x="15.00" y="135.00" fill="#133b55" text-anchor="start" font-size="13">S2</text>
+<rect x="58.00" y="119.00" width="127.99" height="22.00" rx="2" fill="#087569"/>
+<text x="122.00" y="135.00" fill="#fff" text-anchor="middle" font-size="12">25.2%</text>
+<rect x="185.99" y="119.00" width="265.37" height="22.00" rx="2" fill="#3e7099"/>
+<text x="318.68" y="135.00" fill="#fff" text-anchor="middle" font-size="12">52.2%</text>
+<rect x="451.36" y="119.00" width="108.28" height="22.00" rx="2" fill="#de9350"/>
+<text x="505.50" y="135.00" fill="#133b55" text-anchor="middle" font-size="12">21.3%</text>
+<rect x="559.64" y="119.00" width="6.36" height="22.00" rx="2" fill="#a3adb6"/>
+<text x="660.00" y="135.00" fill="#133b55" text-anchor="end" font-size="13">175,939 次</text>
+<text x="15.00" y="173.00" fill="#133b55" text-anchor="start" font-size="13">S3</text>
+<rect x="58.00" y="157.00" width="413.50" height="22.00" rx="2" fill="#087569"/>
+<text x="264.75" y="173.00" fill="#fff" text-anchor="middle" font-size="12">81.4%</text>
+<rect x="471.50" y="157.00" width="64.59" height="22.00" rx="2" fill="#3e7099"/>
+<text x="503.80" y="173.00" fill="#fff" text-anchor="middle" font-size="12">12.7%</text>
+<rect x="536.09" y="157.00" width="27.20" height="22.00" rx="2" fill="#de9350"/>
+<rect x="563.29" y="157.00" width="2.71" height="22.00" rx="2" fill="#a3adb6"/>
+<text x="660.00" y="173.00" fill="#133b55" text-anchor="end" font-size="13">225,330 次</text>
+</g></svg>

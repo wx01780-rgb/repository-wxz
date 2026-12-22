@@ -1,0 +1,31 @@
+{
+  "version": "V5.1",
+  "plan_sha": "158b2e3fb90212550759cb4b4233b253568b7399bcc3db55b3d638991f132a0c",
+  "windows": 96,
+  "matched_actions": 588212,
+  "double_base": 96,
+  "states": 960,
+  "branches": 10915,
+  "trajectories": 11011,
+  "replayed": 10915,
+  "assignments": 66444233,
+  "restored": 38423102,
+  "inputs": 96,
+  "max_occupancy": 2,
+  "scalar_error": 1.5987211554602254e-14,
+  "reward_error": 1.8189894035458565e-12,
+  "errors": {
+    "illegal": 0,
+    "dependency": 0,
+    "overlap": 0,
+    "capacity": 0,
+    "unfinished": 0,
+    "nonfinite": 0
+  },
+  "drained": true,
+  "failures": 0,
+  "holdout_runs": 0,
+  "workers": 12,
+  "wall_s": 850.1606443999917,
+  "trace_bytes": 57353165
+}

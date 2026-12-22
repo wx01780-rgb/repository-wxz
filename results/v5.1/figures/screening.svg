@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="216" viewBox="0 0 680 216"><g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="216.00" rx="2" fill="#f3f7f9"/>
+<text x="16.00" y="26.00" fill="#133b55" text-anchor="start" font-size="15">按整窗成本变化评价已搜索动作</text>
+<rect x="375.00" y="14.00" width="12.00" height="12.00" rx="2" fill="#087569"/>
+<rect x="520.00" y="14.00" width="12.00" height="12.00" rx="2" fill="#ba5224"/>
+<text x="395.00" y="25.00" fill="#133b55" text-anchor="start" font-size="12">改善超过 0.01</text>
+<text x="540.00" y="25.00" fill="#133b55" text-anchor="start" font-size="12">损失超过 0.01</text>
+<text x="16.00" y="63.00" fill="#133b55" text-anchor="start" font-size="13">S2　均匀选择</text>
+<rect x="133.00" y="49.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="133.00" y="49.00" width="35.89" height="17.00" rx="2" fill="#087569"/>
+<text x="374.00" y="63.00" fill="#133b55" text-anchor="end" font-size="13">18.9%</text>
+<rect x="398.00" y="49.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="398.00" y="49.00" width="69.36" height="17.00" rx="2" fill="#ba5224"/>
+<text x="639.00" y="63.00" fill="#133b55" text-anchor="end" font-size="13">36.5%</text>
+<text x="16.00" y="96.00" fill="#133b55" text-anchor="start" font-size="13">S2　频率最高</text>
+<rect x="133.00" y="82.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="133.00" y="82.00" width="31.89" height="17.00" rx="2" fill="#087569"/>
+<text x="374.00" y="96.00" fill="#133b55" text-anchor="end" font-size="13">16.8%</text>
+<rect x="398.00" y="82.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="398.00" y="82.00" width="74.55" height="17.00" rx="2" fill="#ba5224"/>
+<text x="639.00" y="96.00" fill="#133b55" text-anchor="end" font-size="13">39.2%</text>
+<text x="16.00" y="141.00" fill="#133b55" text-anchor="start" font-size="13">S3　均匀选择</text>
+<rect x="133.00" y="127.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="133.00" y="127.00" width="65.82" height="17.00" rx="2" fill="#087569"/>
+<text x="374.00" y="141.00" fill="#133b55" text-anchor="end" font-size="13">34.6%</text>
+<rect x="398.00" y="127.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="398.00" y="127.00" width="81.20" height="17.00" rx="2" fill="#ba5224"/>
+<text x="639.00" y="141.00" fill="#133b55" text-anchor="end" font-size="13">42.7%</text>
+<text x="16.00" y="174.00" fill="#133b55" text-anchor="start" font-size="13">S3　频率最高</text>
+<rect x="133.00" y="160.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="133.00" y="160.00" width="70.63" height="17.00" rx="2" fill="#087569"/>
+<text x="374.00" y="174.00" fill="#133b55" text-anchor="end" font-size="13">37.2%</text>
+<rect x="398.00" y="160.00" width="190.00" height="17.00" rx="2" fill="#e1e9ed"/>
+<rect x="398.00" y="160.00" width="72.99" height="17.00" rx="2" fill="#ba5224"/>
+<text x="639.00" y="174.00" fill="#133b55" text-anchor="end" font-size="13">38.4%</text>
+<text x="16.00" y="201.00" fill="#133b55" text-anchor="start" font-size="12">剔除预实验的 88 窗，按入样概率加权。图中显示离线分组结果。</text>
+</g></svg>

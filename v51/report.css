@@ -1,0 +1,29 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{background:#e6eef3;color:#17384d;font:14px/1.68 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;font-variant-numeric:tabular-nums;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{margin:0}article{width:210mm;height:297mm;padding:13mm 15mm;margin:12px auto;position:relative;break-after:page;background:white}article:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;border-top:4px solid #13756c;font-size:12px;color:#15675f;padding-top:9px}
+footer{position:absolute;bottom:10mm;border-top:1px solid #c7d8e1;color:#506e7c;left:15mm;right:15mm}
+h1,h2{font-size:25px;line-height:1.42;margin:18px 0 12px;color:#123b56}h3{font-size:16px;color:#096d63;margin:17px 0 8px}
+p{margin:9px 0}strong{color:#123b56}a{color:#106c71;text-underline-offset:2px}
+img{display:block;width:100%;margin:13px 0}
+table{width:100%;border-collapse:collapse;font-size:12.8px;line-height:1.5}td,th{border-bottom:1px solid #d9e4e9;padding:5px 6px;text-align:left}
+th{background:#183d57;font-weight:500;color:white;white-space:nowrap}tbody tr:nth-child(even){background:#f1f6f8}
+td[align=right],th[align=right]{text-align:right}
+blockquote{margin:14px 0;border-left:4px solid #12766b;padding:10px 14px;background:#e8f5f1}blockquote p{margin:0}
+ol{padding-left:25px;margin:6px 0}li{padding-left:3px;margin:5px 0}
+section{font-size:15px}
+article:first-child h1{font-size:25px}
+article:first-child blockquote{font-size:15.6px;padding:14px 16px}
+blockquote p strong{color:#106257}
+td:first-child{text-align:left}
+th,td{font-size:13.3px}
+article:nth-child(2) table,article:nth-child(4) table,article:nth-child(6) table{font-variant-numeric:tabular-nums}
+article:nth-child(1) section,article:nth-child(4) section{font-size:14.1px;line-height:1.59}
+article:nth-child(1) blockquote{padding:10px 13px;margin:10px 0;font-size:14.8px}
+article:nth-child(4) td,article:nth-child(4) th{padding:4.2px 6px}
+article:is(:nth-child(2),:nth-child(3),:nth-child(6),:nth-child(7),:nth-child(8),:nth-child(10)) section{font-size:15.5px;line-height:1.74}
+article:is(:nth-child(2),:nth-child(3),:nth-child(6),:nth-child(7),:nth-child(8),:nth-child(10)) td{padding-block:7px}
+article:nth-child(8) h3{margin-top:24px}
+article:nth-child(8) p{margin-block:14px}
+@media print{html{background:white}article{margin:0}}

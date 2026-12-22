@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="240" viewBox="0 0 680 240"><g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="680.00" height="240.00" rx="2" fill="#f3f7f9"/>
+<text x="16.00" y="25.00" fill="#133b55" text-anchor="start" font-size="15">整窗成本下降超过 0.01 的状态占比</text>
+<text x="657.00" y="25.00" fill="#087569" text-anchor="end" font-size="12">●  加权估计及 95% 区间　◆  原始比例</text>
+<line x1="105" x2="105" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="105.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">0%</text>
+<line x1="182" x2="182" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="182.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">20%</text>
+<line x1="259" x2="259" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="259.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">40%</text>
+<line x1="336" x2="336" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="336.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">60%</text>
+<line x1="413" x2="413" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="413.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">80%</text>
+<line x1="490" x2="490" y1="42" y2="206" stroke="#cedde4" stroke-width="1"/>
+<text x="490.00" y="225.00" fill="#133b55" text-anchor="middle" font-size="13">100%</text>
+<text x="15.00" y="66.00" fill="#133b55" text-anchor="start" font-size="13">S0 基准</text>
+<line x1="105.0" x2="133.98912628026275" y1="59" y2="59" stroke="#087569" stroke-width="3"/>
+<line x1="105.0" x2="105.0" y1="54" y2="64" stroke="#087569" stroke-width="2"/>
+<line x1="133.98912628026275" x2="133.98912628026275" y1="54" y2="64" stroke="#087569" stroke-width="2"/>
+<circle cx="115.54420206659013" cy="59" r="5" fill="#087569"/>
+<path d="M119.4375,65l5,5 -5,5 -5,-5z" fill="#133b55"/>
+<text x="660.00" y="66.00" fill="#133b55" text-anchor="end" font-size="12.4">2.7% [0.0%, 7.5%]</text>
+<text x="15.00" y="108.00" fill="#133b55" text-anchor="start" font-size="13">S1 低</text>
+<line x1="105.0" x2="105.0" y1="101" y2="101" stroke="#087569" stroke-width="3"/>
+<line x1="105.0" x2="105.0" y1="96" y2="106" stroke="#087569" stroke-width="2"/>
+<line x1="105.0" x2="105.0" y1="96" y2="106" stroke="#087569" stroke-width="2"/>
+<circle cx="105.0" cy="101" r="5" fill="#087569"/>
+<path d="M105.0,107l5,5 -5,5 -5,-5z" fill="#133b55"/>
+<text x="660.00" y="108.00" fill="#133b55" text-anchor="end" font-size="12.4">0.0% [0.0%, 0.0%]</text>
+<text x="15.00" y="150.00" fill="#133b55" text-anchor="start" font-size="13">S2 高</text>
+<line x1="271.92616042849295" x2="350.67873508161625" y1="143" y2="143" stroke="#087569" stroke-width="3"/>
+<line x1="271.92616042849295" x2="271.92616042849295" y1="138" y2="148" stroke="#087569" stroke-width="2"/>
+<line x1="350.67873508161625" x2="350.67873508161625" y1="138" y2="148" stroke="#087569" stroke-width="2"/>
+<circle cx="312.6059689494143" cy="143" r="5" fill="#087569"/>
+<path d="M323.16666666666663,149l5,5 -5,5 -5,-5z" fill="#133b55"/>
+<text x="660.00" y="150.00" fill="#133b55" text-anchor="end" font-size="12.4">53.9% [43.4%, 63.8%]</text>
+<text x="15.00" y="192.00" fill="#133b55" text-anchor="start" font-size="13">S3 过载</text>
+<line x1="379.59674533659137" x2="438.3995512596299" y1="185" y2="185" stroke="#087569" stroke-width="3"/>
+<line x1="379.59674533659137" x2="379.59674533659137" y1="180" y2="190" stroke="#087569" stroke-width="2"/>
+<line x1="438.3995512596299" x2="438.3995512596299" y1="180" y2="190" stroke="#087569" stroke-width="2"/>
+<circle cx="410.55929100354405" cy="185" r="5" fill="#087569"/>
+<path d="M396.9583333333333,191l5,5 -5,5 -5,-5z" fill="#133b55"/>
+<text x="660.00" y="192.00" fill="#133b55" text-anchor="end" font-size="12.4">79.4% [71.3%, 86.6%]</text>
+</g></svg>

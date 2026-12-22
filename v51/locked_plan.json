@@ -1,0 +1,20 @@
+{
+  "files": {
+    "baseline.csv": "315efe4e744de88a3a2a4e0a1a6fca40d907f0e6b3f9712f952e91aa64dac606",
+    "population.csv": "bb1aa8d06d2d4d1ab3edc58c581910bf2491dd9f3ca1a26c162d89da859a5f52",
+    "states.csv": "7ccd7dba1015b93f40cf8bfd91628c863ca34402cb1ea967d55e5b63ddc8d79f",
+    "candidates.csv": "9d1de6b7336b5058325cb52c01c2fee765427e45a1cc588e34c953b9a95bdf54",
+    "baseline_audit.csv": "81a58f9aec1284ae1c4ff1395cdfd7a27a12ade44ff48a252c9f08e4d3509bde"
+  },
+  "branches": 10915,
+  "states": 960,
+  "eligible": 46795,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "win32",
+  "arch": "AMD64",
+  "programs": {
+    "run51.py": "32ee97c8025091f18c2d9086613781c171646a7ead19218d0e63f017d882653a",
+    "protocol.json": "12ea3210491ecafdc210ce6ce9ee4b399c0bacbb19fc7c01a13e9a816ecf9c79"
+  }
+}
