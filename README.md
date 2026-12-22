@@ -1,6 +1,27 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
-当前版本为 **V4.4 任务—资源匹配能力专项诊断**。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
+当前版本为 **V5.0 EDF+EFT 预实验**。预实验已完成并通过复核，正式诊断和独立验证待审批。本版固定 V4.1 和种子 42，未训练、改进或调用学习策略。
+
+[在线报告及正式实验建议](results/v5.0/pilot/report.md) · [PDF 报告](results/v5.0/pilot/report.pdf) · [数据索引](results/v5.0/pilot/README.md) · [源代码与复核命令](v50/README.md) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.0-pilot)
+
+在 EDF+EFT 的 8 个历史窗口抽取 32 个状态，比较 357 个不同的单步替代动作。107 个动作改善、210 个变差、40 个持平。24 个状态至少找到一次改善，整窗成本降幅超过 0.01 的 8 个状态均来自 S2 或 S3。样本为分层抽取，结果不能解释为全轨迹改善率或在线策略收益。
+
+| 交付项目 | 版本和位置 |
+|---|---|
+| 完成状态 | 8 个基准和 357 个分支完整重放通过，预留窗口 5000–5023 未使用 |
+| 实验源码库 | 本地 v3repo 独立分支 `experiments/v5.0-edf-eft-pilot` · Commit `cc0f284fba0bad3058c4c387ac11758ba7faf7da` |
+| 公开交付库 | repository-wxz 的 [main](https://github.com/wx01780-rgb/repository-wxz/tree/main) 与 [独立分支](https://github.com/wx01780-rgb/repository-wxz/tree/experiments/v5.0-edf-eft-pilot) · [hgat-ppo-v5.0-pilot](https://github.com/wx01780-rgb/repository-wxz/tree/hgat-ppo-v5.0-pilot) |
+| 交付内容 Commit | [950c7e6d4267d7979f2694919008aa2532acc0eb](https://github.com/wx01780-rgb/repository-wxz/commit/950c7e6d4267d7979f2694919008aa2532acc0eb) · 包含源码、配置、报告、复核脚本与在线数据，后续索引提交仅补充版本与校验信息 |
+| 实验记录 | [执行协议](results/v5.0/pilot/protocol.json) · [抽样计划](results/v5.0/pilot/plan.json) · [历史基准](results/v5.0/pilot/baseline.csv) · [验收](results/v5.0/pilot/qa.json) · 本版未训练，无新增训练日志 |
+| 核心数据 | [状态](results/v5.0/pilot/states.csv) · [候选](results/v5.0/pilot/candidates.csv) · [原始结果](results/v5.0/pilot/branches.csv) · [统计](results/v5.0/pilot/summary.csv) · [严格交互](results/v5.0/pilot/interactions.csv) · [案例](results/v5.0/pilot/cases.csv) |
+| 程序 | [候选与配置](v50/design.py) · [干预](v50/pilot.py) · [统计](v50/stats.py) · [复核](v50/review.py) · [重放](v50/replay.py) |
+| 发布与备份 | [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.0-pilot/HGAT-PPO_V5.0_pilot_full.zip) · [轻量复核包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.0-pilot/HGAT-PPO_V5.0_pilot_review.zip) · [公开 Git 备份](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.0-pilot/HGAT-PPO_V5.0_pilot_git.zip) · [压缩包 SHA-256](HGAT-PPO_V5.0_pilot_SHA256.txt) · [在线数据校验表](results/v5.0/pilot/SHA256SUMS.txt) |
+
+在本仓库根目录运行 `python v50/review.py results/v5.0/pilot` 即可复算关键结果。实验源码库与公开交付库历史各自独立，提交编号不同。公开 Git 备份止于上述交付内容提交。
+
+## 历史版本 V4.4
+
+以下为 **V4.4 任务—资源匹配能力专项诊断**。实验使用合成计算任务，研究云、边、端之间的任务分配和核心选择。
 
 [在线阅读报告](results/v4.4/report.md) · [PDF 报告](results/v4.4/report.pdf) · [实验数据和案例](results/v4.4/README.md) · [诊断源码](v44/) · [发布页](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v4.4)
 
