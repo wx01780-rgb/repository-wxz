@@ -1,6 +1,28 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
-当前版本为 **V5.0 EDF+EFT 预实验**。预实验已完成并通过复核，正式诊断和独立验证待审批。本版固定 V4.1 和种子 42，未训练、改进或调用学习策略。
+当前版本为 **V5.1 EDF+EFT 决策改善空间正式诊断**。96 个历史窗口、960 个状态、10,915 个不同替代动作已完成逐步复核。固定种子 42，仿真、约束及目标沿用 V4.1。没有改动调度规则或训练模型，独立验证与扩搜尚未执行。
+
+[在线报告](results/v5.1/report.md) · [PDF 报告](results/v5.1/report.pdf) · [原始数据及统计图表](results/v5.1/README.md) · [源代码及复核](v51/README.md) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.1)
+
+按入样概率加权，整窗平均成本可下降超过 0.01 的状态比例在 S2 为 53.9%，S3 为 79.4%。剔除预实验 8 窗后分别为 53.6% 和 77.9%。这些比例来自限定搜索的事后观察，无法当作在线收益。下一步建议先研究改派风险与后续业务超期影响，等待审批。
+
+| 交付项目 | 版本和位置 |
+|---|---|
+| 状态 | 96 个基准、10,915 个反事实分支核验通过，96 个独立验证窗口未启用 |
+| 实验源码库 | 本地 v3repo 分支 `experiments/v5.1-edf-eft-diagnosis` · Commit `fae450b252f8098535217c0d120f6d2bb58849e5` |
+| GitHub 交付库 | repository-wxz 的 [main](https://github.com/wx01780-rgb/repository-wxz/tree/main) 与 [独立分支](https://github.com/wx01780-rgb/repository-wxz/tree/experiments/v5.1-edf-eft-diagnosis) · [hgat-ppo-v5.1](https://github.com/wx01780-rgb/repository-wxz/tree/hgat-ppo-v5.1) |
+| 交付内容 Commit | [92745623051382d3c6d34ebeefacdc92997dcf71](https://github.com/wx01780-rgb/repository-wxz/commit/92745623051382d3c6d34ebeefacdc92997dcf71) · 含实验源码、统计脚本、配置、在线数据与报告，索引提交另列下载信息 |
+| 实验记录 | [冻结方案](results/v5.1/protocol.json) · [入样锁定](results/v5.1/plan.json) · [基准](results/v5.1/baseline.csv) · [验收](results/v5.1/qa.json) · 无新增训练日志 |
+| 诊断数据 | [抽样概率](results/v5.1/population.csv) · [决策状态](results/v5.1/states.csv) · [候选](results/v5.1/candidates.csv) · [全部干预](results/v5.1/branches.csv) · [典型案例](results/v5.1/cases.csv) |
+| 统计结果 | [原始与加权](results/v5.1/summary.csv) · [区间](results/v5.1/intervals.csv) · [超期与成本贡献](results/v5.1/attribution.csv) · [联合价值](results/v5.1/joint.csv) · [折外诊断](results/v5.1/screen.csv) |
+| 源码 | [执行与重放](v51/run51.py) · [统计](v51/statistics51.py) · [条件频率](v51/screen51.py) · [快速核验](v51/review51.py) · [案例导出](v51/case51.py) |
+| 发布归档 | [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.1/HGAT-PPO_V5.1_full.zip) · [轻量包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.1/HGAT-PPO_V5.1_review.zip) · [公开 Git 备份](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.1/HGAT-PPO_V5.1_git.zip) · [压缩包 SHA-256](HGAT-PPO_V5.1_SHA256.txt) · [在线文件校验表](results/v5.1/SHA256SUMS.txt) |
+
+在仓库根目录执行 `python v51/review51.py results/v5.1` 快速复核。实验库与公开交付库各自维护提交历史，公开备份止于上述交付内容提交。
+
+## 历史版本 V5.0
+
+以下为 **V5.0 EDF+EFT 预实验**。预实验已完成并通过复核，正式诊断和独立验证待审批。本版固定 V4.1 和种子 42，未训练、改进或调用学习策略。
 
 [在线报告及正式实验建议](results/v5.0/pilot/report.md) · [PDF 报告](results/v5.0/pilot/report.pdf) · [数据索引](results/v5.0/pilot/README.md) · [源代码与复核命令](v50/README.md) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.0-pilot)
 
