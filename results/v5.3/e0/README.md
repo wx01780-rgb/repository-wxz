@@ -10,7 +10,7 @@
 |冻结基线|[b218f5dbcb1bcafbe0d22ab92e21604ad85f68e1](https://github.com/wx01780-rgb/repository-wxz/commit/b218f5dbcb1bcafbe0d22ab92e21604ad85f68e1)|
 |方案与输入锁定|[f0c47affe01ee09b729d106d39e5721a4981cdfc](https://github.com/wx01780-rgb/repository-wxz/commit/f0c47affe01ee09b729d106d39e5721a4981cdfc)|
 |实验源码、数据与日志|[0b5a5e2ba3c023819f2088f0370ed3283a20f0ca](https://github.com/wx01780-rgb/repository-wxz/commit/0b5a5e2ba3c023819f2088f0370ed3283a20f0ca)|
-|报告与交付提交|[解析 E0 发布标签对应的完整提交](https://github.com/wx01780-rgb/repository-wxz/commit/hgat-ppo-v5.3-e0)，完整包内 VERSION.txt 另记 SHA|
+|报告与交付提交|[5d38a3fc81ae82f95b814f7ee12b3d91c3b8932f](https://github.com/wx01780-rgb/repository-wxz/commit/5d38a3fc81ae82f95b814f7ee12b3d91c3b8932f)，与标签和包内 VERSION.txt 一致|
 
 本版从 GitHub 交付仓库的冻结提交建立独立工作树，未使用本地实验源码库的默认远端。按交接书的冻结要求，入口限定在本版本目录，原根目录与 main 保持原状。所有相对路径均以当前交付树为准。
 
@@ -43,3 +43,15 @@
 [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e0/HGAT-PPO_V5.3_E0_full.zip) 收录 E0 代码、测试数据、运行日志与全部证据。[轻量复核包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e0/HGAT-PPO_V5.3_E0_review.zip) 省略 raw 目录，保留展开快照和核心数据。[Git 增量备份](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e0/HGAT-PPO_V5.3_E0_git.zip) 需已有 V5.1 基线，未收录未审查的其他分支。原始交接材料和参数文档未重新公开。
 
 下载后以 Get-FileHash -Algorithm SHA256 核对[校验表](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e0/HGAT-PPO_V5.3_E0_SHA256.txt)。包内 SHA256SUMS.txt 记录本包成员。evidence_sha256.csv 列出该提交中 E0 两个目录的成员，排除清单自身。
+
+
+### 发布后完整性核对
+
+已从公开下载地址回读 4 个附件，字节与本地完全一致。交付提交的 126 个文件已从 GitHub 源码归档逐一比对。本次索引补充只涉及 README 和对应清单。原包在版本记录表中使用标签名作为提交链接，GitHub 返回 404，请使用上表的完整提交号或包内 VERSION.txt。归档、标签、实验数据与代码保持不变。
+
+|附件|字节|SHA-256|
+|---|---:|---|
+|HGAT-PPO_V5.3_E0_full.zip|18620117|fafd0502d7dd5960e36f586e38e9bc93c4204e20837b881c915a72dde2ced9f8|
+|HGAT-PPO_V5.3_E0_git.zip|18596871|c7693751030183738ed622ff01a5dd3c083344eb8c1523bf01fa3b76f32d4302|
+|HGAT-PPO_V5.3_E0_review.zip|765541|7951299a7b4960f14c5338a7269038eabde5ed62734bd4761941dedbe17db795|
+|HGAT-PPO_V5.3_E0_SHA256.txt|277|047504393b7287defa1c2bd79969374591efd1731393c0aadb4f7824bfaa4422|
