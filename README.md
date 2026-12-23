@@ -9,6 +9,7 @@
 - 独立分支为 [v5.3-e1-gain-prediction](https://github.com/wx01780-rgb/repository-wxz/tree/v5.3-e1-gain-prediction)，E0 起点为 d78338258ab61699d29f6501608440550a6d9ef8。
 - 运行前协议与数据提交为 [829c2eb6e2e0e4ef33c658831868956e235010b5](https://github.com/wx01780-rgb/repository-wxz/commit/829c2eb6e2e0e4ef33c658831868956e235010b5)。
 - 实验源码、报告、权重和结果提交为 [221d4f84cd9f0edcd3b6012bf9b4adede81a2a61](https://github.com/wx01780-rgb/repository-wxz/commit/221d4f84cd9f0edcd3b6012bf9b4adede81a2a61)。
+- 交付提交及发布标签指向 [a88a31869daa642678a49a88ebae8b2b89dcd575](https://github.com/wx01780-rgb/repository-wxz/commit/a88a31869daa642678a49a88ebae8b2b89dcd575)。[下载路径、SHA-256 和发布核验](results/v5.3/e1/发布核验.md) 记录四个附件的回下载结果。
 - 本版直接从交付仓库的 E0 分支建立独立工作树。原本地实验库的默认远端未作交付地址。仅更新本分支，main、E0、V5.1 及其标签保持不变。
 
 ## 历史版本记录

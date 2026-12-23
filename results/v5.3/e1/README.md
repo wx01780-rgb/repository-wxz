@@ -34,6 +34,8 @@
 
 ## 下载
 
+[交付提交、直接下载、大小及 SHA-256 核验记录](发布核验.md)
+
 [完整包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e1/HGAT-PPO_V5.3_E1_full.zip) 含 E1、复现依赖的 E0 目录和全部归档证据。另需两份历史原始输入，下载方式见源码说明。
 
 [轻量包](https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e1/HGAT-PPO_V5.3_E1_review.zip) 供快速阅读与查数，不含逐窗压缩快照、权重、完整候选大表或 E0 目录。
