@@ -1,0 +1,11 @@
+{
+  "protocol": "15f6b6b937cc932ac4501c4a26f3b01e17012888c03d86168af6163677819790",
+  "plan": "bbee1b425dfca4d62f1dc800d6eed44679c7c571461d5f065a746e60182fffcd",
+  "runtime": "86945ab9faac7390074e23434e8975831ca26c9f7dd449a81fc276e113a4e745",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "os": "win32",
+  "arch": "AMD64",
+  "assertions": true,
+  "holdout_access": 0
+}

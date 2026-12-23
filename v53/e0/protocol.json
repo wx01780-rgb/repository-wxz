@@ -1,0 +1,47 @@
+{
+  "stage": "V5.3 E0",
+  "base": "b218f5dbcb1bcafbe0d22ab92e21604ad85f68e1",
+  "branch": "v5.3-e0-audit",
+  "version": "M0.2-Freeze / MGGR-PPO A0.1",
+  "seed": 42,
+  "uid": [
+    "S0_4000",
+    "S0_4001",
+    "S0_4002",
+    "S1_4000",
+    "S1_4001",
+    "S1_4002",
+    "S2_4000",
+    "S2_4001",
+    "S2_4002",
+    "S3_4000",
+    "S3_4001",
+    "S3_4002"
+  ],
+  "part": {
+    "4000": "dev_train",
+    "4001": "dev_validation",
+    "4002": "dev_test"
+  },
+  "h3": "One predeclared point/window from V5.1 states, 2..48 legal dispatches, prefer multiple ready jobs, then first step. Exhaust all legal dispatches including EDF reference. Never force WAIT.",
+  "repeat": 2,
+  "rule": "engine.choose('EDF') with EFT, no proactive WAIT; record environment can_wait independently",
+  "h1": "unit weight 1; half-open [max(t+max_in,tail),start+c/speed), exact positive intersection",
+  "h2": "online projection v1, one-job topological earliest finish on currently eligible cores with local virtual serial tails and all-predecessor barriers; scheduled commitments reconstructed at dispatch, not future observations. Backward P+max(link+R) separate from forward job ETA including reservations and feedback. No future traffic.",
+  "h3_label": "candidate minus baseline SUM of job costs. scale 1. V5.1 conversion = -n * deltaJ. delta_U is the difference of sums.",
+  "tolerance": {
+    "snapshot": "exact",
+    "actions": "exact",
+    "cost_abs": 1e-8,
+    "feature_abs": 1e-10,
+    "historical_abs": 1e-8,
+    "reward_abs": 1e-7,
+    "repeat": "exact"
+  },
+  "timeout_s_per_action": 120,
+  "h3_workers": 6,
+  "record_workers": 6,
+  "holdout": "No generation, access or use of reserved windows. Allowlist only.",
+  "v51": "7c2ecf49187f7a7c316fd52c44bdf904f45297365d73c544e69495f1f0d56c98",
+  "v42": "432ff1fb8f462e1550a2b54d765fa00cc0993a18f74dd9d0acf394c1cacbb1b4"
+}
