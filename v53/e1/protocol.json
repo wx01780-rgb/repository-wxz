@@ -1,0 +1,135 @@
+{
+  "version": "V5.3 E1 / M0.2 / A0.1",
+  "task_sha256": "c005c4b47a1821efe941c60e7c3b2591d0c170b4f28aa13e621710ee64d9ce1f",
+  "model_sha256": "f04109f8dea46b46df01a4adc7fac4ac269428fd425c7c0a940afddc5a89c227",
+  "seed": 42,
+  "order": [
+    "Ridge",
+    "GBDT",
+    "MLP"
+  ],
+  "groups": {
+    "G1": "L",
+    "G2": "LR",
+    "G3": "LD",
+    "G4": "LRD"
+  },
+  "columns": {
+    "L": [
+      "eft_s",
+      "deadline_left_s",
+      "eligible_n"
+    ],
+    "R": [
+      "tail_offset_s",
+      "count",
+      "ready_n",
+      "G",
+      "age_s"
+    ],
+    "D": [
+      "cp_fast_s",
+      "R_hat_s",
+      "slack_hat_s",
+      "unfinished",
+      "comm_s"
+    ]
+  },
+  "target": "deltaJ=-jobs*V51.deltaJ",
+  "gain": "-deltaJ",
+  "direction_eps": 1e-8,
+  "folds": 6,
+  "inner": "outer+1 mod 6",
+  "train": "56 inner train, 14 inner validation, 70 refit, 14 outer test per fold; never train on pilot/E0",
+  "fit_weight": "1/#evaluated in each state, mean 1; equal state and window",
+  "Ridge": {
+    "solver": "svd",
+    "alpha": [
+      1,
+      100
+    ]
+  },
+  "GBDT": {
+    "estimator": "HistGradientBoostingRegressor",
+    "loss": "squared_error",
+    "max_iter": 100,
+    "max_leaf_nodes": [
+      7,
+      15
+    ],
+    "learning_rate": 0.06,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1,
+    "early_stopping": false
+  },
+  "MLP": {
+    "hidden_layer_sizes": [
+      [
+        32
+      ],
+      [
+        64,
+        32
+      ]
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.001,
+    "batch_size": 128,
+    "learning_rate_init": 0.001,
+    "max_iter": 80,
+    "tol": 0,
+    "n_iter_no_change": 100,
+    "early_stopping": false,
+    "shuffle": true
+  },
+  "trials": 2,
+  "thresholds": [
+    0,
+    0.01,
+    0.1,
+    0.5,
+    1,
+    2,
+    5,
+    "always_EDF"
+  ],
+  "gate": "choose if predicted gain > tau; ties in validation prefer stricter threshold",
+  "primary": "GBDT forced top-1, S23 pooled, equal window, equal state",
+  "aggregate": [
+    "ALL",
+    "S23",
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "comparisons": [
+    "G2-G1",
+    "G3-G1",
+    "G4-G2",
+    "G4-G1",
+    "G4-G3",
+    "G4-G3-G2+G1"
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "B": 10000,
+    "level": 0.95,
+    "unit": "paired windows stratified by load; percentile"
+  },
+  "low_tolerance": 0.0001,
+  "mae_drop": 0.05,
+  "auc_min": 0.6,
+  "latency_passes": 7,
+  "random_seed": 42,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "data_lock": "6c783cc6e3640a598134d8932d59b0f62e1ca036872628ad019caa579e2f872c"
+}

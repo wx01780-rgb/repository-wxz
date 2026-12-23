@@ -1,0 +1,21 @@
+{
+  "windows": 96,
+  "states": 960,
+  "eligible": 46795,
+  "evaluated": 10915,
+  "formal_rows": 9531,
+  "excluded_rows": 1384,
+  "formal_windows": 84,
+  "formal_states": 840,
+  "missing": 0,
+  "overlap_E0": 144,
+  "old_error": 5.115907697472721e-13,
+  "spot_checks": 96,
+  "max_spot_error": 1.1652900866465643e-12,
+  "max_identity_error": 2.3874235921539366e-12,
+  "snapshot_rebuilt": 960,
+  "events": 1343529,
+  "dispatch": 588212,
+  "poison_invariant": 11875,
+  "held_out": 0
+}
