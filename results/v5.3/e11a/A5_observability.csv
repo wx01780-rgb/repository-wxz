@@ -1,0 +1,48 @@
+﻿field,unit,source,cost,available,future_truth,eligible_online,coverage_n,denominator,notes
+t_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+priority,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+limit_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+deadline_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+kind,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+age_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+core,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+device,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+rate,work/s,ledger.context,O(1),before_action,0,1,2974,2974,
+tail_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+count,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+work,work,ledger.context,O(1),before_action,0,1,2974,2974,
+comm_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+proc_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+back_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+wait_hat_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+left_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+right_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+eft_s,s,online.demand,O(1+d),before_action,0,1,2974,2974,
+energy_hat_J,J,online.demand,O(1+d),before_action,0,1,2974,2974,
+rivals,index or count,online.resource,O(R*(1+d)),before_action,0,1,2974,2974,
+G,index or count,online.resource,O(R*(1+d)),before_action,0,1,2974,2974,other ready jobs only; counts nodes
+cp_work,work,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,
+cp_fast_s,s,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,
+R_hat_s,s,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,
+eta_s,s,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,
+slack_hat_s,s,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,
+unfinished,index or count,online.project,O(Q*(V+E)),before_action,0,1,2974,2974,ready node only
+deadline_left_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+eligible_n,index or count,features.encode,O(Q),before_action,0,1,2974,2974,
+tail_offset_s,s,ledger.context,O(1),before_action,0,1,2974,2974,
+ready_n,index or count,ledger.context,O(1),before_action,0,1,2974,2974,
+active_jobs,id,ledger.context,O(A),before_action,0,1,2974,2974,"computable, not fitted"
+ready_nodes,id,ledger.context,O(R),before_action,0,1,2974,2974,"computable, not fitted"
+reservations,s,known assignment + start/end from dispatch ledger,O(Q),before_action,0,1,2974,2974,"computable, not fitted"
+legal_cores,id,online.legal,O(Q),before_action,0,1,2974,2974,"computable, not fitted"
+remaining_DAG,nodes+edges,arrived job descriptor + done,O(V+E),before_action,0,1,2974,2974,"computable, not fitted"
+reservation_difference,s,online.demand for baseline and edit,O(1+d),before_action,0,1,2974,2974,"computable, not fitted"
+realized_wait,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+completion,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+other_gain,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+future_arrivals,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+actual_suffix,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+final_penalty,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+realized_energy,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+max_parent_after_edit,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input
+first_divergence,label,paired archives,offline,offline_only,1,0,0,2974,forbidden as input

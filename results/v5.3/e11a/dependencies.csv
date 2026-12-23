@@ -1,0 +1,22 @@
+﻿file,function,line,keys,simulator_attrs,calls,status
+online.py,delay,4,links tier,,map sorted,PASS
+online.py,times,8,c dev nodes out power pred speed src tx upload,,all delay len map max sum,PASS
+online.py,legal,18,allowed count ready,,len,PASS
+online.py,demand,21,ass hw jobs t tail,,ValueError legal times,PASS
+online.py,resource,26,overlap ready weight,,demand dict int legal max min sum,PASS
+online.py,project,39,D R_hat_s ass at back_hat_s c completed count cp_fast_s cp_work dev hw jobs nodes p_hat_s pred reserved speed t tail unfinished,,delay demand dict enumerate len list max min range rank reversed sum times,PASS
+online.py,vector,85,D R_hat_s at c count cp_fast_s cp_work dev hw jobs kind nodes p since speed t tail unfinished,,all demand dict len map project resource,PASS
+online.py,rank,65,,,times,PASS
+ledger.py,keyset,4,,,enumerate sorted,PASS
+ledger.py,maskbits,6,,,enumerate sum,PASS
+ledger.py,context,60,completed count graph hw i job ready ready_since reserved scheduled t tail,,dict list map set,PASS
+ledger.py,__init__,9,dev,,len set,PASS
+ledger.py,offer,13,nodes pred,,all enumerate,PASS
+ledger.py,arrive,17,at,,list set,PASS
+ledger.py,read,34,active base core_bits count new policy ready step t tail wait,,any bool keyset maskbits min sorted tuple,PASS
+ledger.py,dispatch,45,nodes policy t,,len times,PASS
+ledger.py,expand,53,,,dict keyset sorted,PASS
+record.py,hardware,7,devices links,,dict,PASS
+record.py,visible,10,D at c kind name nodes out p pred src upload,,dict,PASS
+record.py,capture,13,,active can_wait count jobs ready t tail,dict enc list maskbits sorted visible,PASS
+features.py,encode,8,count deadline_s ready t tail_s,,len list sum vector,PASS

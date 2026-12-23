@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 0 860 264"><rect width="100%" height="100%" fill="#f4f8fa"/><g font-family="Microsoft YaHei, sans-serif" fill="#183d57" font-size="16">
+<text x="22" y="26" text-anchor="start" fill="#183d57">全窗累计成本差 ΔJ　·　各时点单独积分</text>
+<path d="M72 186 L790 186" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="58" y="191" text-anchor="end" fill="#183d57">-10</text>
+<path d="M72 156 L790 156" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="58" y="161" text-anchor="end" fill="#183d57">-5</text>
+<path d="M72 126 L790 126" fill="none" stroke="#183d57" stroke-width="1"/>
+<text x="58" y="131" text-anchor="end" fill="#183d57">0</text>
+<path d="M72 96 L790 96" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="58" y="101" text-anchor="end" fill="#183d57">5</text>
+<path d="M72 66 L790 66" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="58" y="71" text-anchor="end" fill="#183d57">10</text>
+<circle cx="103" cy="125.7235955695625" r="5" fill="#225784"/>
+<text x="103" y="248" text-anchor="middle" fill="#183d57">0.1 s</text>
+<path d="M103 125.7235955695625 L266 126.33271758727801" fill="none" stroke="#225784" stroke-width="3"/>
+<circle cx="266" cy="126.33271758727801" r="5" fill="#225784"/>
+<text x="266" y="248" text-anchor="middle" fill="#183d57">0.5 s</text>
+<path d="M266 126.33271758727801 L429 129.2049450925391" fill="none" stroke="#225784" stroke-width="3"/>
+<circle cx="429" cy="129.2049450925391" r="5" fill="#225784"/>
+<text x="429" y="248" text-anchor="middle" fill="#183d57">1 s</text>
+<path d="M429 129.2049450925391 L592 103.27902046615816" fill="none" stroke="#225784" stroke-width="3"/>
+<circle cx="592" cy="103.27902046615816" r="5" fill="#225784"/>
+<text x="592" y="248" text-anchor="middle" fill="#183d57">2 s</text>
+<path d="M592 103.27902046615816 L755 48.191394001736015" fill="none" stroke="#225784" stroke-width="3"/>
+<circle cx="755" cy="48.191394001736015" r="5" fill="#225784"/>
+<text x="755" y="248" text-anchor="middle" fill="#183d57">排空</text>
+<text x="815" y="52.191394001736015" text-anchor="middle" fill="#225784">S2</text>
+<circle cx="103" cy="126.54609786777402" r="5" fill="#b4512f"/>
+<path d="M103 126.54609786777402 L266 122.97566798457427" fill="none" stroke="#b4512f" stroke-width="3"/>
+<circle cx="266" cy="122.97566798457427" r="5" fill="#b4512f"/>
+<path d="M266 122.97566798457427 L429 121.50235697709408" fill="none" stroke="#b4512f" stroke-width="3"/>
+<circle cx="429" cy="121.50235697709408" r="5" fill="#b4512f"/>
+<path d="M429 121.50235697709408 L592 112.06356070038215" fill="none" stroke="#b4512f" stroke-width="3"/>
+<circle cx="592" cy="112.06356070038215" r="5" fill="#b4512f"/>
+<path d="M592 112.06356070038215 L755 202.24574902261423" fill="none" stroke="#b4512f" stroke-width="3"/>
+<circle cx="755" cy="202.24574902261423" r="5" fill="#b4512f"/>
+<text x="815" y="206.24574902261423" text-anchor="middle" fill="#b4512f">S3</text></g></svg>

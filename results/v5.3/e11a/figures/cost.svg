@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="226" viewBox="0 0 860 226"><rect width="100%" height="100%" fill="#f4f8fa"/><g font-family="Microsoft YaHei, sans-serif" fill="#183d57" font-size="16">
+<text x="22" y="30" text-anchor="start" fill="#183d57">其他业务总成本差 ΔJ　·　均值和窗口级 95% 区间</text>
+<path d="M162 46 L162 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="162" y="202" text-anchor="middle" fill="#183d57">-30</text>
+<path d="M252 46 L252 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="252" y="202" text-anchor="middle" fill="#183d57">-20</text>
+<path d="M342 46 L342 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="342" y="202" text-anchor="middle" fill="#183d57">-10</text>
+<path d="M432 46 L432 176" fill="none" stroke="#183d57" stroke-width="1"/>
+<text x="432" y="202" text-anchor="middle" fill="#183d57">0</text>
+<path d="M522 46 L522 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="522" y="202" text-anchor="middle" fill="#183d57">10</text>
+<path d="M612 46 L612 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="612" y="202" text-anchor="middle" fill="#183d57">20</text>
+<path d="M702 46 L702 176" fill="none" stroke="#d7e5e9" stroke-width="1"/>
+<text x="702" y="202" text-anchor="middle" fill="#183d57">30</text>
+<text x="25" y="75" text-anchor="start" fill="#183d57">S2</text>
+<path d="M393.3499838566149 70 L718.3720491607991 70" fill="none" stroke="#225784" stroke-width="3"/>
+<circle cx="545.4111492776777" cy="70" r="5" fill="#225784"/>
+<path d="M393.3499838566149 63 L393.3499838566149 77" fill="none" stroke="#225784" stroke-width="2"/>
+<path d="M718.3720491607991 63 L718.3720491607991 77" fill="none" stroke="#225784" stroke-width="2"/>
+<text x="826" y="75" text-anchor="end" fill="#225784">+12.601</text>
+<text x="25" y="119" text-anchor="start" fill="#183d57">S3</text>
+<path d="M139.5363281778786 114 L496.92884807282394 114" fill="none" stroke="#b4512f" stroke-width="3"/>
+<circle cx="314.4455686850964" cy="114" r="5" fill="#b4512f"/>
+<path d="M139.5363281778786 107 L139.5363281778786 121" fill="none" stroke="#b4512f" stroke-width="2"/>
+<path d="M496.92884807282394 107 L496.92884807282394 121" fill="none" stroke="#b4512f" stroke-width="2"/>
+<text x="826" y="119" text-anchor="end" fill="#b4512f">-13.062</text>
+<text x="25" y="163" text-anchor="start" fill="#183d57">S2 + S3</text>
+<path d="M313.0965466690675 158 L555.8193764511849 158" fill="none" stroke="#168577" stroke-width="3"/>
+<circle cx="429.9283589813871" cy="158" r="5" fill="#168577"/>
+<path d="M313.0965466690675 151 L313.0965466690675 165" fill="none" stroke="#168577" stroke-width="2"/>
+<path d="M555.8193764511849 151 L555.8193764511849 165" fill="none" stroke="#168577" stroke-width="2"/>
+<text x="826" y="163" text-anchor="end" fill="#168577">-0.230</text></g></svg>
