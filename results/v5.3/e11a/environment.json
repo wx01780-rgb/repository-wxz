@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "logical": 20,
+  "ram_GiB": 15.7,
+  "disk_free_GiB": 89.26,
+  "seed": 42,
+  "workers": 8,
+  "assertions": true,
+  "manual": "3c9ff4cf89c1b5308fbf8ec011b9b379021dc3aa03c49e67c4f522e1adc88da7",
+  "M02": "f04109f8dea46b46df01a4adc7fac4ac269428fd425c7c0a940afddc5a89c227",
+  "e1_check": "0a641b3fba47721abec92902235aebb8fcc36c26fc10eb12278add7262a7d15f",
+  "e0_check": "8ccf097dfb53d70b2e2f79a6c3d0ca9733f987877cfed2d69b671c6e78fb7802",
+  "e1_protocol": "bf49ee37bd124a2540cbfb822fe7fc2c89ea2b07e4e433890cbb9fa365324e2c",
+  "e1_report": "5e80491e2588529b0a08103f3e39b8fe2c73a0c7ed3c2976cf89e4aba34efef7",
+  "e0_report": "8f567763b66173452749ab8f19b32a7c528bf6de5faebff283057c13ba281e51",
+  "formal_choices": 6720
+}

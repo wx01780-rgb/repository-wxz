@@ -1,0 +1,88 @@
+{
+  "stage": "V5.3 E1.1-A | M1 G1→G2",
+  "e1_head": "553fde8796272fdf70367cf7215eac302b5fc3fe",
+  "e1_delivery": "a88a31869daa642678a49a88ebae8b2b89dcd575",
+  "v51_commit": "b218f5dbcb1bcafbe0d22ab92e21604ad85f68e1",
+  "task_sha256": "ed5f109fcb3fc135a6f31120f09a66f63da58be7e7b7d38a7aba4d7396d60cdf",
+  "v51": "7c2ecf49187f7a7c316fd52c44bdf904f45297365d73c544e69495f1f0d56c98",
+  "v42": "432ff1fb8f462e1550a2b54d765fa00cc0993a18f74dd9d0acf394c1cacbb1b4",
+  "branch": "v5.3-e11a-mechanism-diagnostic",
+  "seed": 42,
+  "sampling": "numpy.default_rng(42); S0..S3 in order, one generator; choice(sorted 4003..4023,6,replace=False); ranks 1..3 discovery and 4..6 internal. 10 states sorted by dispatch step per window. All historical labeled alternatives only.",
+  "sample": [
+    [
+      4014,
+      4016,
+      4022,
+      4021,
+      4011,
+      4004
+    ],
+    [
+      4016,
+      4013,
+      4021,
+      4015,
+      4022,
+      4018
+    ],
+    [
+      4020,
+      4011,
+      4005,
+      4018,
+      4017,
+      4015
+    ],
+    [
+      4018,
+      4022,
+      4004,
+      4008,
+      4011,
+      4019
+    ]
+  ],
+  "excluded": "4000..4002 no samples. 5000..5023 sealed, no read/generation. Shared historical tables only for integrity and filtered to selected 24 before analysis.",
+  "gate": "rank=1 in each load; first state all bids. 4 baselines plus pilot alternatives are reused. Recorder OFF = verified frozen G2/V5.1 traces + full digests. ON recorded without engine modification. Match SHA of actions, tasks, links, clock, reward and terminal costs plus prefix, mask, RNG and input. Stop on any failure.",
+  "budget": {
+    "baseline": 24,
+    "states": 240,
+    "alternatives_max": 2880,
+    "workers": 8,
+    "expected_minutes": "6–22 simulation and extraction + 4–15 accounting, verification and packaging. Network transfers extra.",
+    "expected_disk_GiB": "1–12; refuse before starting if under 12 GiB free"
+  },
+  "estimation": "One intervention per branch, EDF+EFT suffix drained. No additional action search or illegal forced mediation. No predictor, training, method selection or E1.1-B.",
+  "tolerances": {
+    "absolute": 1e-8,
+    "relative": 1e-10,
+    "direction": 1e-8,
+    "mean_gain_band": 0.01,
+    "action": "exact"
+  },
+  "roles": "target=alternative job i; source=original job separate only if different; other=all except i, including displaced source. original/candidate: same task different core=R, changed task same core=T, else joint=J. arrival<=decision is arrived.",
+  "A1": "Inspect tail, occupied count, legal mask and ready jobs just after dispatch; next dispatch sequence divergence (also at equal time), assignment changes by node identity; direct blocker = changed queued time in direction of slower arm AND immediate previous reservation on that arm is its initial node, positive input queue. Other blockers after k separate. Core changes by same-node both later.",
+  "A2": "For each job, at joins trace max predecessor by finish time, unique critical switches, delayed parent absorbed if release unchanged, transmitted if max moves with parent. Direct witness needs other job, same core root, identified blocker, queue, finish and cost moving together, >=1 successor edge through actual max paths, ready and finish changes of same sign up to feedback. Strict path further requires identical root dispatch/input and same core throughout path, no change in downstream processing/communication, equal signed propagation at each milestone to numerical tolerance. Root=sink separate. Mixed when simultaneous changes. No claim of identified natural mediation.",
+  "A3": "T=C-arrival; J=2T+0.2E+0.4pU; U=max(0,T-D)/D. delta=candidate-baseline, gain=-delta. strata never, enter, exit, both; p,D,kind and arrival group. Other-job arrived/future share=sum absolute job deltaJ in group / sum absolute job deltaJ. Penalty share=sum abs(0.4p deltaU)/sum(abs(2deltaT)+abs(0.2deltaE)+abs(0.4p deltaU)). Signed net alongside, undefined if no mass.",
+  "A4": "Case rule per load: lower median by (gain,bid) within strict negative, zero, positive, plus largest positive and most negative, explicit missing; include all chains and mixed/unknown flags. Compare costs from decision to horizon: overlap response time, overdue after deadline and dispatch energy including exactly t+h and t after shared prefix. Terminal via original rewards.",
+  "horizons": [
+    0.1,
+    0.5,
+    1,
+    2,
+    "end"
+  ],
+  "A5": "Audit only original E1 within 240 states: count candidate variation of G and unfinished from ready semantics. Distinct observation vs posthoc logs; no new feature design. Global E1 assertions are context only.",
+  "statistics": "Within window arithmetic mean over included branches; share ratios pool absolute masses per window. Outer equal window weights; P25/50/75 of window statistics, individual branch distribution also tabulated. All, discovery and internal separately, loads S0..S3 and S23 stratified. Stratified subsets without contributing windows left missing. Resample whole paired windows within load, percentile intervals. No significance/independence claim.",
+  "bootstrap": {
+    "B": 10000,
+    "seed": 42,
+    "ci": [
+      0.025,
+      0.975
+    ]
+  },
+  "primary": "S2/S3 mean other deltaJ, absolute arrived and future job shares, branch coverage of direct blocking and resource-DAG episodes, penalty share. Also separate source and third jobs. V5.1 strict +/-0.01 mean-gain bands; independent strict total sign tolerance 1e-8.",
+  "judgment": "H-A scoped support for reproducible event-verified strict other-job multi-node paths with queue→completion→cost in the same direction in discovery and internal across distinct windows. Mixed paths only descriptive. H-B dominance proxy: over half absolute other cost on jobs with actual downstream destination/order changes outside direct paths in both halves. H-C dominance: future mass > half in both halves. These are overlapping exposure criteria, not identified causes. H-D descriptive only. E2 paired diagnostic at most; G2 not adjudicated."
+}
