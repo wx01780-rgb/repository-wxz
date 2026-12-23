@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img"><title>相对 EDF+EFT 的单步收益</title>
+<rect width="100%" height="100%" rx="12" fill="#f3f7f9"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="18" y="29" font-size="19" text-anchor="start" fill="#1b3d51">相对 EDF+EFT 的单步收益</text>
+<text x="935" y="29" font-size="18" text-anchor="end" fill="#1b3d51">均值及 95% 区间</text>
+<line x1="238.38016528925618" x2="238.38016528925618" y1="44" y2="259" stroke="#d5e1e6" stroke-width="1"/>
+<text x="238.38016528925618" y="283" font-size="16" text-anchor="middle" fill="#577181">-30</text>
+<line x1="346.2314049586777" x2="346.2314049586777" y1="44" y2="259" stroke="#667e8c" stroke-width="2"/>
+<text x="346.2314049586777" y="283" font-size="16" text-anchor="middle" fill="#577181">0</text>
+<line x1="454.08264462809916" x2="454.08264462809916" y1="44" y2="259" stroke="#d5e1e6" stroke-width="1"/>
+<text x="454.08264462809916" y="283" font-size="16" text-anchor="middle" fill="#577181">30</text>
+<line x1="561.9338842975206" x2="561.9338842975206" y1="44" y2="259" stroke="#d5e1e6" stroke-width="1"/>
+<text x="561.9338842975206" y="283" font-size="16" text-anchor="middle" fill="#577181">60</text>
+<line x1="633.8347107438017" x2="633.8347107438017" y1="44" y2="259" stroke="#d5e1e6" stroke-width="1"/>
+<text x="633.8347107438017" y="283" font-size="16" text-anchor="middle" fill="#577181">80</text>
+<text x="18" y="68" font-size="18" text-anchor="start" fill="#1b3d51">随机替换</text>
+<line x1="238.00297648716716" x2="344.8522140251449" y1="62" y2="62" stroke="#bc4b2f" stroke-width="3.5"/>
+<line x1="238.00297648716716" x2="238.00297648716716" y1="56" y2="68" stroke="#bc4b2f" stroke-width="2"/>
+<line x1="344.8522140251449" x2="344.8522140251449" y1="56" y2="68" stroke="#bc4b2f" stroke-width="2"/>
+<circle cx="295.1583588251135" cy="62" r="6.7" fill="#bc4b2f"/>
+<text x="935" y="68" font-size="18" text-anchor="end" fill="#bc4b2f">-14.21  [-30.10, -0.38]</text>
+<text x="18" y="110" font-size="18" text-anchor="start" fill="#1b3d51">G1 局部</text>
+<line x1="247.18400581160893" x2="340.0382193531129" y1="104" y2="104" stroke="#bc4b2f" stroke-width="3.5"/>
+<line x1="247.18400581160893" x2="247.18400581160893" y1="98" y2="110" stroke="#bc4b2f" stroke-width="2"/>
+<line x1="340.0382193531129" x2="340.0382193531129" y1="98" y2="110" stroke="#bc4b2f" stroke-width="2"/>
+<circle cx="296.10755490324016" cy="104" r="6.7" fill="#bc4b2f"/>
+<text x="935" y="110" font-size="18" text-anchor="end" fill="#bc4b2f">-13.94  [-27.55, -1.72]</text>
+<text x="18" y="152" font-size="18" text-anchor="start" fill="#1b3d51">G4 联合</text>
+<line x1="245.8008149782593" x2="325.2102438538839" y1="146" y2="146" stroke="#bc4b2f" stroke-width="3.5"/>
+<line x1="245.8008149782593" x2="245.8008149782593" y1="140" y2="152" stroke="#bc4b2f" stroke-width="2"/>
+<line x1="325.2102438538839" x2="325.2102438538839" y1="140" y2="152" stroke="#bc4b2f" stroke-width="2"/>
+<circle cx="286.5378389195712" cy="146" r="6.7" fill="#bc4b2f"/>
+<text x="935" y="152" font-size="18" text-anchor="end" fill="#bc4b2f">-16.60  [-27.94, -5.85]</text>
+<text x="18" y="194" font-size="18" text-anchor="start" fill="#1b3d51">G4 允许回退</text>
+<line x1="311.18539674218573" x2="345.7482535982018" y1="188" y2="188" stroke="#bc4b2f" stroke-width="3.5"/>
+<line x1="311.18539674218573" x2="311.18539674218573" y1="182" y2="194" stroke="#bc4b2f" stroke-width="2"/>
+<line x1="345.7482535982018" x2="345.7482535982018" y1="182" y2="194" stroke="#bc4b2f" stroke-width="2"/>
+<circle cx="330.39335603252226" cy="188" r="6.7" fill="#bc4b2f"/>
+<text x="935" y="194" font-size="18" text-anchor="end" fill="#bc4b2f">-4.41  [-9.75, -0.13]</text>
+<text x="18" y="236" font-size="18" text-anchor="start" fill="#1b3d51">事后参考上界</text>
+<line x1="555.5393800285112" x2="645.7742727637378" y1="230" y2="230" stroke="#00796b" stroke-width="3.5"/>
+<line x1="555.5393800285112" x2="555.5393800285112" y1="224" y2="236" stroke="#00796b" stroke-width="2"/>
+<line x1="645.7742727637378" x2="645.7742727637378" y1="224" y2="236" stroke="#00796b" stroke-width="2"/>
+<circle cx="599.2670115060237" cy="230" r="6.7" fill="#00796b"/>
+<text x="935" y="236" font-size="18" text-anchor="end" fill="#00796b">+70.38  [+58.22, +83.32]</text></g></svg>

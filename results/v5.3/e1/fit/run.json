@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "protocol_sha": "bf49ee37bd124a2540cbfb822fe7fc2c89ea2b07e4e433890cbb9fa365324e2c",
+  "lock": "6c783cc6e3640a598134d8932d59b0f62e1ca036872628ad019caa579e2f872c",
+  "fits": 216,
+  "outer": 72,
+  "models": 12,
+  "workers": 6,
+  "env": {
+    "PYTHONHASHSEED": "42",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

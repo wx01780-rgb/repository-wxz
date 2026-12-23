@@ -1,0 +1,12 @@
+{
+  "primary": "GBDT forced top-1, S23 pooled, equal window, equal state",
+  "criteria": {
+    "H1": false,
+    "H2": false,
+    "joint_gain": false,
+    "joint_MAE": false,
+    "AUC": false,
+    "low_load": false
+  },
+  "science": false
+}

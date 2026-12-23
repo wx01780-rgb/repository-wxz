@@ -1,0 +1,16 @@
+{
+  "execution": true,
+  "science": false,
+  "leakage_findings": 0,
+  "split_overlap": 0,
+  "missing_rows": 0,
+  "traced": 10915,
+  "formal": 9531,
+  "models": 12,
+  "refits": 72,
+  "windows": 84,
+  "states": 840,
+  "decision_rows": 23520,
+  "weights_max_error": 0.0,
+  "fit_warnings": 72
+}

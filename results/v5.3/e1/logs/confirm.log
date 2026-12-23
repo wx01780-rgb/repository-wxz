@@ -1,0 +1,3 @@
+2026-12-23T15:58:15+0800 PASS selection rules, 13 columns and behavior tables. Monte Carlo zero frequency among selected: 1
+2026-12-23T15:58:15+0800 PASS 2 figures
+2026-12-23T15:58:16+0800 PASS exact data lock and scientific replay 23 tables; OOF predictions, gates, ranking, decisions and intervals matched
