@@ -1,0 +1,29 @@
+{
+  "stage": "V5.4-P1 exploration only. Old G2 remains unpassed. No P2, PPO, independent validation or sealed access.",
+  "task_sha256": "fb45f5c6678049ab6eefb07748e12e4337f17d467af2385ec6567192c07d5237",
+  "base": "a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e",
+  "branch": "v5.4-p1-risk-scheduling",
+  "seed": 42,
+  "V51": "7c2ecf49187f7a7c316fd52c44bdf904f45297365d73c544e69495f1f0d56c98",
+  "V42": "432ff1fb8f462e1550a2b54d765fa00cc0993a18f74dd9d0acf394c1cacbb1b4",
+  "windows": [[4014,4016,4022,4021,4011,4004],[4016,4013,4021,4015,4022,4018],[4020,4011,4005,4018,4017,4015],[4018,4022,4004,4008,4011,4019]],
+  "configs": {"G0":["EDF","EFT",null],"G1":["DS","EFT",null],"G2_025":["EDF","CA",0.25],"G2_050":["EDF","CA",0.5],"G2_100":["EDF","CA",1.0],"G3_025":["DS","CA",0.25],"G3_050":["DS","CA",0.5],"G3_100":["DS","CA",1.0]},
+  "scope": "24 reused development windows only. 5000-5023 sealed. No generation. No fitting, tuning or search. Only requested exploration under M0.2 and V4.1.",
+  "budget": {"formal":192,"pilot_included":32,"remainder":160,"workers":8,"extra_full_runs":0,"unit_tests":"synthetic fixtures and state-only checks. Compare G2(0) against G0 on the G0 path without additional step. Test masked future inputs at first dispatch and every 256th dispatch per trajectory. No label feeds selector."},
+  "preflight": "Lock sources, protocol, manifests before synthetic tests and first runs. Run first window of each load for all configs then verify before other windows. Any failure stops affected stage with log, no imputation. Pilot is reused.",
+  "rules": {
+    "G0":"Environment.choose('EDF') directly. Forced wait via dual.bridge.advance for all policies.",
+    "DS":"One projection per ready business on fresh state. Topological ID order. Keep dispatched core and known finish (actual for completed). For unassigned release=max(now,estimated predecessor finishes), parallel input after release, copy core tails. Minimize compute finish then core ID among all 34 virtual cores including full ones. Add return only after fixing unique sink. Slack=arrival+D-now-max(0,return-now). Min slack then business ID. Within job maximize remaining compute-only path using maximum hardware speed then node ID.",
+    "EFT":"Exact (finish+sink_return,core ID) on legal cores only.",
+    "CA":"F=(finish+sink_return)-now+lambda*max(0,finish-max(now,tail)). Min F then core ID. Lambda 0 test only. Noncausal proxy.",
+    "G2":"Original EDF deadline, job ID, node ID then CA.",
+    "G3":"DS plus CA."
+  },
+  "objective": "T=feedback-arrival, U=max(0,T-D)/D, J=sum(2T+0.2E+0.4pU), late=T>D. Per window and type report arithmetic business means. Keep component totals and means.",
+  "quality": "Exact baseline actions, dispatch times, queues, finish, job fields and archived event digests. All actions checked, all jobs drained. No forbidden state reads. Error <= 1e-8+1e-10*max(abs(a),abs(b)).",
+  "timing": "perf_counter_ns for every dispatch, including state reads, projection, scoring, sorting, selection and DS ledger update after dispatch. Exclude engine transitions, forced waits, verification, tests and logging. Raw pooled p50/p95/max on same host, per load and overall. No latency requirement.",
+  "estimand": "Six windows equal within each load. Cost improvement % = 100*(mean J0-mean Jg)/mean J0. Late pp = 100*(mean late_g - mean late_0). Pair windows. 10000 shared paired resamples per load in S0 to S3 order with numpy.default_rng(42); percentile [2.5,97.5]. Exploratory only.",
+  "thresholds": {"S2_min_improvement_pct":3,"S3_min_improvement_pct":3,"S2_max_late_pp":0,"S3_max_late_pp":0,"S0_min_improvement_pct":-1,"S1_min_improvement_pct":-1,"legal_drained_no_detected_leak":true},
+  "ranking": "All gates required on unrounded point estimates. G0 reference only. Passing configurations by descending mean of S2 and S3 improvement, then fewer modified modules, then lower lambda (none treated as 0) and ID. If none pass, nearest descriptive candidate minimizes count of failed numerical gates, then sum of positive shortfalls in threshold points then same ordering. No promotion. If any pass recommend freeze only, no independent test.",
+  "comparisons": "Within lambda compare G3-G1 and G3-G2 and additive interaction J3-J2-J1+J0 in mean J units. No attribution of mechanism. Per-window worst high-load outcomes retained."
+}

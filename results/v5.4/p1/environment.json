@@ -1,0 +1,16 @@
+{
+  "base": "a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "logical_cpu": 20,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 42,
+  "workers": 8,
+  "hashseed": "42",
+  "single_thread_libraries": true,
+  "assertions": true,
+  "V51": "7c2ecf49187f7a7c316fd52c44bdf904f45297365d73c544e69495f1f0d56c98",
+  "V42": "432ff1fb8f462e1550a2b54d765fa00cc0993a18f74dd9d0acf394c1cacbb1b4",
+  "scenario": "historical development only"
+}
