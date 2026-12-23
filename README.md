@@ -1,5 +1,18 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
+## V5.3 E1 全局收益辨识能力实验
+
+**实验执行通过，科学目标未通过，等待独立科研审查。** 已完成 84 个正式开发窗口、9,531 个替代动作的六折对照。主分析没有发现稳定的 H1 或 H2 增量，未启动 E2 或训练 PPO。
+
+[实验报告](results/v5.3/e1/E1实验报告.md) · [PDF](results/v5.3/e1/E1实验报告.pdf) · [数据与日志索引](results/v5.3/e1/README.md) · [完整源码与复现](v53/e1/README.md) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.3-e1)
+
+- 独立分支为 [v5.3-e1-gain-prediction](https://github.com/wx01780-rgb/repository-wxz/tree/v5.3-e1-gain-prediction)，E0 起点为 d78338258ab61699d29f6501608440550a6d9ef8。
+- 运行前协议与数据提交为 [829c2eb6e2e0e4ef33c658831868956e235010b5](https://github.com/wx01780-rgb/repository-wxz/commit/829c2eb6e2e0e4ef33c658831868956e235010b5)。
+- 实验源码、报告、权重和结果提交为 [221d4f84cd9f0edcd3b6012bf9b4adede81a2a61](https://github.com/wx01780-rgb/repository-wxz/commit/221d4f84cd9f0edcd3b6012bf9b4adede81a2a61)。
+- 本版直接从交付仓库的 E0 分支建立独立工作树。原本地实验库的默认远端未作交付地址。仅更新本分支，main、E0、V5.1 及其标签保持不变。
+
+## 历史版本记录
+
 当前版本为 **V5.1 EDF+EFT 决策改善空间正式诊断**。96 个历史窗口、960 个状态、10,915 个不同替代动作已完成逐步复核。固定种子 42，仿真、约束及目标沿用 V4.1。没有改动调度规则或训练模型，独立验证与扩搜尚未执行。
 
 [在线报告](results/v5.1/report.md) · [PDF 报告](results/v5.1/report.pdf) · [原始数据及统计图表](results/v5.1/README.md) · [源代码及复核](v51/README.md) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.1)
