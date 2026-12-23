@@ -8,6 +8,7 @@
 
 - 独立分支为 [v5.3-e11a-mechanism-diagnostic](https://github.com/wx01780-rgb/repository-wxz/tree/v5.3-e11a-mechanism-diagnostic)，起点为 553fde8796272fdf70367cf7215eac302b5fc3fe。本轮直接在交付仓库的独立工作树执行，本地旧源码库 v3repo 未改动。未合并 main。
 - 协议及样本锁定提交为 555dbb1f1ffb0e2b2d0afe5b63fa5e0648b14894，配对重放源码为 bc0662a67f215625c9ff0f2cd71fb963702879c0，统计与核验源码为 a55b7d92ad9521e810039cfdb6a9ef16638b97da。
+- 交付提交 [a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e](https://github.com/wx01780-rgb/repository-wxz/commit/a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e) 已发布并通过[远端文件和下载核验](results/v5.3/e11a/发布核验.md)。本条记录为发布后索引更新，标签仍指向交付提交。
 - 交付源码目录为 v53/e11a，结果目录为 results/v5.3/e11a。发布标签为 hgat-ppo-v5.3-e11a。完整实验包、轻量包、Git 备份及十一份原始轨迹分卷均按文件名核验。
 
 ## V5.3 E1 全局收益辨识能力实验
