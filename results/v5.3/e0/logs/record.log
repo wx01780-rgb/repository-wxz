@@ -1,0 +1,14 @@
+record start 2026-12-23T14:41:21+0800
+S1_4000 {'events': 5821, 'pairs': 126613, 'feature_error': 0.0}
+S1_4001 {'events': 6016, 'pairs': 129971, 'feature_error': 0.0}
+S1_4002 {'events': 6093, 'pairs': 132795, 'feature_error': 0.0}
+S0_4001 {'events': 12026, 'pairs': 249502, 'feature_error': 0.0}
+S0_4002 {'events': 11686, 'pairs': 241110, 'feature_error': 0.0}
+S0_4000 {'events': 11936, 'pairs': 243962, 'feature_error': 0.0}
+S2_4001 {'events': 16786, 'pairs': 226487, 'feature_error': 0.0}
+S2_4002 {'events': 16790, 'pairs': 208700, 'feature_error': 0.0}
+S2_4000 {'events': 16967, 'pairs': 140567, 'feature_error': 0.0}
+S3_4001 {'events': 21554, 'pairs': 212645, 'feature_error': 0.0}
+S3_4000 {'events': 21557, 'pairs': 266906, 'feature_error': 0.0}
+S3_4002 {'events': 21355, 'pairs': 251939, 'feature_error': 0.0}
+record end 2026-12-23T14:41:39+0800 failed windows: 0

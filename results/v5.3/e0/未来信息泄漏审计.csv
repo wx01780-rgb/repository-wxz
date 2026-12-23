@@ -1,0 +1,13 @@
+﻿检查项,方法,检查结果,证据,判定
+输入白名单,自动,12 窗，仅 4000–4002，外部输入文件逐一校验,runtime_hashes.csv,PASS
+捕获入口,自动,428 次业务描述读取均在到达之后，伪字段不改变捕获结果,guard.csv,PASS
+读依赖,自动,AST 检查 21 个函数，约束导入、模拟器属性、字面键和动态调用,dependencies.csv,PASS
+列与张量,自动,32 列顺序白名单与拒绝集互斥，CSV 与 NPY 逐值相等，全部有限,schema.json,PASS
+结果扰动,自动,注入结果哨兵并改变索引与策略字段，337 行特征、竞争明细与逐节点估计完全不变,poison.csv,PASS
+分区,自动,12 个输入哈希互异，三个开发分区按整窗隔离，交叉为 0,split_checks.csv,PASS
+采样路径,代码审查,setup 只按 uid、合法动作数、ready 业务数和步号选点，不以改善量筛选,plan.csv,PASS
+未来到达,代码审查,capture 仅索引 active 中新出现的业务，context 只接收已到达图与账本。完整事件堆留在离线重放,guard.csv,PASS
+任务结果,代码审查,已预约任务的预计终点由派发时刻和历史尾部重算。真实 tasks 和 done 不传给 online,source_map.csv,PASS
+旧观测,代码审查,state.observe 在 12 个点只取掩码和索引作旁证，含历史 finish 的观测张量未送入 E0 特征,快照一致性测试明细.csv,PASS
+标识与标签,代码审查,EDF 只读引擎。features.py 独立读取计划和快照，特征与标签仅在离线比对键时关联,row_keys.csv,PASS
+H2 动态量,代码审查,仅用已知 DAG 和当前尾部，无未来流量、实际等待或最终超期。未知竞争不补真值,h2_nodes.csv,PASS

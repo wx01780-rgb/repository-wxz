@@ -1,0 +1,13 @@
+S0_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 34
+S0_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 31
+S0_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 28
+S1_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 34
+S1_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 33
+S1_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 34
+S2_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 33
+S2_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 16
+S2_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 17
+S3_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 18
+S3_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 28
+S3_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 31
+PASS {"windows": 12, "events": 168587, "dispatch": 73731, "waits": 94856, "optional_wait": 73607, "jobs": 10962, "legal_pairs": 2431197, "exact": 168587, "label_snapshots": 12, "label_pairs": 337, "non_reference": 325, "v51_matched": 144, "conversion_abs_max": 5.115907697472721e-13, "sum_abs_max": 4.014566457044566e-13, "base_abs_max": 0.0, "reward_abs_max": 1.3642420526593924e-12, "feature_abs_max": 0.0, "max_s": 1.1269554999889806, "failures": 0, "illegal": 0, "timeout": 0, "undrained": 0, "H1": 3326, "H2": 2298, "max_G": 32, "positive_G": 143, "partitions": {"dev_train": 119, "dev_validation": 108, "dev_test": 110}, "unit_tests": 23, "columns": 32, "splits_crossed": 0, "poison_unchanged": 337, "repeat_exact": 337, "window_ids": ["S0_4000", "S0_4001", "S0_4002", "S1_4000", "S1_4001", "S1_4002", "S2_4000", "S2_4001", "S2_4002", "S3_4000", "S3_4001", "S3_4002"]}

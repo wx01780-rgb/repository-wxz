@@ -1,0 +1,71 @@
+V5.1 spec/*.xlsx missing in original. Recovering from SHA-verified V4.2 review into runtime copy.
+Verified xlsx af126896a11072efe6a408842784a38f47453471afbde5d6c19aa0cee8ccb448
+Verified docx da20ba9cd84e5cf4fd0d127b7e5e3a862bab5ca8269840f1ffa4bff869c071a0
+Locked 12 development windows, 337 dispatches incl. reference
+record start 2026-12-23T14:46:23+0800
+S1_4000 {'events': 5821, 'pairs': 126613, 'feature_error': 0.0}
+S1_4001 {'events': 6016, 'pairs': 129971, 'feature_error': 0.0}
+S1_4002 {'events': 6093, 'pairs': 132795, 'feature_error': 0.0}
+S0_4000 {'events': 11936, 'pairs': 243962, 'feature_error': 0.0}
+S0_4002 {'events': 11686, 'pairs': 241110, 'feature_error': 0.0}
+S0_4001 {'events': 12026, 'pairs': 249502, 'feature_error': 0.0}
+S2_4001 {'events': 16786, 'pairs': 226487, 'feature_error': 0.0}
+S2_4002 {'events': 16790, 'pairs': 208700, 'feature_error': 0.0}
+S2_4000 {'events': 16967, 'pairs': 140567, 'feature_error': 0.0}
+S3_4001 {'events': 21554, 'pairs': 212645, 'feature_error': 0.0}
+S3_4000 {'events': 21557, 'pairs': 266906, 'feature_error': 0.0}
+S3_4002 {'events': 21355, 'pairs': 251939, 'feature_error': 0.0}
+record end 2026-12-23T14:46:42+0800 failed windows: 0
+H1 两任务候选集合不相交 [0, 1, 0, 0, 1, null, null] [0, 1, 0, 0, 1, null, null] PASS
+H1 同核区间 [0,2) 与 [3,5) [0, 1, 1, 0, 1, 3.0, 5.0] [0, 1, 1, 0, 1, 3.0, 5.0] PASS
+H1 同核区间 [0,2) 与 [2,4) [0, 1, 1, 0, 1, 2.0, 4.0] [0, 1, 1, 0, 1, 2.0, 4.0] PASS
+H1 同核区间 [0,2) 与 [1,3) [1, 1, 1, 1, 1, 1.0, 3.0] [1, 1, 1, 1, 1, 1.0, 3.0] PASS
+H1 同核区间 [0,2) 与 [0,2) [1, 1, 1, 1, 1, 0.0, 2.0] [1, 1, 1, 1, 1, 0.0, 2.0] PASS
+H1 满核剔除且拒绝强制派发 [false, true] [false, true] PASS
+H1 空 ready 无派发动作 [0, true] [0, true] PASS
+H1 同业务有两个 ready 也排除自身 [0, 0] [0, 0] PASS
+H1 单位权重逐任务加总并尊重尾部 [2, 2, 1, 1, 1, 4.0, 6.0] [2, 2, 1, 1, 1, 4.0, 6.0] PASS
+H1 无穷工作量拒绝 [true] [true] PASS
+H2 单节点非单位速度，工作量与秒分离 [6, 3, 3, 3, 7] [6.0, 3.0, 3.0, 3.0, 7.0] PASS
+H2 线性链反向递推 [9, 9, 9, 9, 1] [9.0, 9.0, 9.0, 9.0, 1.0] PASS
+H2 双分支汇合取最大值 [7, 7, 7, 7, 3] [7.0, 7.0, 7.0, 7.0, 3.0] PASS
+H2 短支延长两秒被吸收 [7, 7, 8] [7.0, 7.0, 8.0] PASS
+H2 长支延长两秒向后传播 [9] [9.0] PASS
+H2 跨设备依赖及终端回传 [2, 2, 14, 16, -6] [2.0, 2.0, 14.0, 16.0, -6.0] PASS
+H2 入口上传四秒和回传两秒 [2, 2, 2, 8, 2] [2.0, 2.0, 2.0, 8.0, 2.0] PASS
+H2 已完成子图归零，多输入取最大五秒 [0, 0, 0, 5, 7] [0.0, 0.0, 0.0, 5.0, 7.0] PASS
+H2 汇合前驱未齐不可派发 [true, 1] [true, 1] PASS
+H2 已预约父节点限制汇合释放 [2, 4, 4, 4] [2.0, 4.0, 4.0, 4.0] PASS
+H2 尾部排队使估计裕量为负 [1, 1, 1, 13, -3] [1.0, 1.0, 1.0, 13.0, -3.0] PASS
+H2 伪造事后结果不影响估计 [2, 2, 2, 2, 8] [2.0, 2.0, 2.0, 2.0, 8.0] PASS
+H2 NaN 拒绝 [true] [true] PASS
+PASS AST functions 21 online matrix (337, 32) poisoned rows 337 H1 rivals 3326 H2 nodes 2298
+PASS guarded descriptors 428 across 12 snapshots. Frozen function ranges 112
+h3 start 2026-12-23T14:46:45+0800
+S1_4002 {'pairs': 34, 'matched': 12, 'worst_seconds': 0.362}
+S1_4001 {'pairs': 33, 'matched': 12, 'worst_seconds': 0.355}
+S1_4000 {'pairs': 34, 'matched': 12, 'worst_seconds': 0.372}
+S0_4002 {'pairs': 28, 'matched': 12, 'worst_seconds': 0.715}
+S0_4001 {'pairs': 31, 'matched': 12, 'worst_seconds': 0.747}
+S0_4000 {'pairs': 34, 'matched': 12, 'worst_seconds': 0.69}
+S2_4001 {'pairs': 16, 'matched': 12, 'worst_seconds': 0.696}
+S2_4002 {'pairs': 17, 'matched': 12, 'worst_seconds': 0.932}
+S2_4000 {'pairs': 33, 'matched': 12, 'worst_seconds': 0.874}
+S3_4000 {'pairs': 18, 'matched': 12, 'worst_seconds': 1.122}
+S3_4001 {'pairs': 28, 'matched': 12, 'worst_seconds': 1.012}
+S3_4002 {'pairs': 31, 'matched': 12, 'worst_seconds': 1.163}
+h3 end 2026-12-23T14:47:29+0800 failed windows: 0
+S0_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 34
+S0_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 31
+S0_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 28
+S1_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 34
+S1_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 33
+S1_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 34
+S2_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 33
+S2_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 16
+S2_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 17
+S3_4000 dev_train PASS journal, masks, keys, paired archives, historical conversions 18
+S3_4001 dev_validation PASS journal, masks, keys, paired archives, historical conversions 28
+S3_4002 dev_test PASS journal, masks, keys, paired archives, historical conversions 31
+PASS {"windows": 12, "events": 168587, "dispatch": 73731, "waits": 94856, "optional_wait": 73607, "jobs": 10962, "legal_pairs": 2431197, "exact": 168587, "label_snapshots": 12, "label_pairs": 337, "non_reference": 325, "v51_matched": 144, "conversion_abs_max": 5.115907697472721e-13, "sum_abs_max": 4.014566457044566e-13, "base_abs_max": 0.0, "reward_abs_max": 1.3642420526593924e-12, "feature_abs_max": 0.0, "max_s": 1.1631802000047173, "failures": 0, "illegal": 0, "timeout": 0, "undrained": 0, "H1": 3326, "H2": 2298, "max_G": 32, "positive_G": 143, "partitions": {"dev_train": 119, "dev_validation": 108, "dev_test": 110}, "unit_tests": 23, "columns": 32, "splits_crossed": 0, "poison_unchanged": 337, "repeat_exact": 337, "window_ids": ["S0_4000", "S0_4001", "S0_4002", "S1_4000", "S1_4001", "S1_4002", "S2_4000", "S2_4001", "S2_4002", "S3_4000", "S3_4001", "S3_4002"]}
+PASS archived vs rerun: snapshots, journals, 337 labels, tensors, guards and trajectories
