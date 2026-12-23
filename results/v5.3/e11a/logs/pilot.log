@@ -1,0 +1,7 @@
+2026-12-23T21:17:38+0800 pilot START 4
+2026-12-23T21:17:41+0800 {'uid': 'S1_4016', 'phase': 'pilot', 'branches': 12, 'elapsed_s': 2.071622399962507, 'cpu_s': 2.015625, 'peak_MiB': 49.0, 'bytes_to_date': 315922}
+2026-12-23T21:17:43+0800 {'uid': 'S0_4014', 'phase': 'pilot', 'branches': 12, 'elapsed_s': 3.8475820000167005, 'cpu_s': 3.765625, 'peak_MiB': 59.9, 'bytes_to_date': 1048690}
+2026-12-23T21:17:44+0800 {'uid': 'S2_4020', 'phase': 'pilot', 'branches': 12, 'elapsed_s': 5.170938999974169, 'cpu_s': 5.015625, 'peak_MiB': 69.3, 'bytes_to_date': 4942233}
+2026-12-23T21:17:46+0800 {'uid': 'S3_4018', 'phase': 'pilot', 'branches': 12, 'elapsed_s': 6.938504999969155, 'cpu_s': 6.734375, 'peak_MiB': 77.2, 'bytes_to_date': 4730839}
+2026-12-23T21:17:47+0800 PASS pilot verified trajectories 52 compressed blocks 208 bytes 11037684
+2026-12-23T21:17:47+0800 elapsed_s 8.84830300003523

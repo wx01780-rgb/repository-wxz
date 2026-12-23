@@ -1,0 +1,27 @@
+2026-12-23T21:17:56+0800 remaining START 24
+2026-12-23T21:18:39+0800 {'uid': 'S2_4017', 'phase': 'remaining', 'branches': 80, 'elapsed_s': 42.51095019996865, 'cpu_s': 41.703125, 'peak_MiB': 68.9, 'bytes_to_date': 34915652}
+2026-12-23T21:18:53+0800 {'uid': 'S2_4015', 'phase': 'remaining', 'branches': 106, 'elapsed_s': 56.68573560001096, 'cpu_s': 55.5625, 'peak_MiB': 70.2, 'bytes_to_date': 30983285}
+2026-12-23T21:19:14+0800 {'uid': 'S3_4018', 'phase': 'remaining', 'branches': 100, 'elapsed_s': 77.28514549997635, 'cpu_s': 75.78125, 'peak_MiB': 78.3, 'bytes_to_date': 66886988}
+2026-12-23T21:19:14+0800 {'uid': 'S3_4008', 'phase': 'remaining', 'branches': 111, 'elapsed_s': 77.7350701999967, 'cpu_s': 76.3125, 'peak_MiB': 78.5, 'bytes_to_date': 81592626}
+2026-12-23T21:19:16+0800 {'uid': 'S3_4004', 'phase': 'remaining', 'branches': 106, 'elapsed_s': 79.40739210002357, 'cpu_s': 77.9375, 'peak_MiB': 79.4, 'bytes_to_date': 57670089}
+2026-12-23T21:19:22+0800 {'uid': 'S3_4011', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 84.84007830003975, 'cpu_s': 83.328125, 'peak_MiB': 78.6, 'bytes_to_date': 71632554}
+2026-12-23T21:19:22+0800 {'uid': 'S3_4019', 'phase': 'remaining', 'branches': 119, 'elapsed_s': 85.55126810004003, 'cpu_s': 84.0, 'peak_MiB': 79.9, 'bytes_to_date': 76326811}
+2026-12-23T21:19:25+0800 {'uid': 'S2_4018', 'phase': 'remaining', 'branches': 89, 'elapsed_s': 45.538119399978314, 'cpu_s': 44.8125, 'peak_MiB': 68.9, 'bytes_to_date': 26535508}
+2026-12-23T21:19:27+0800 {'uid': 'S3_4022', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 90.49279669998214, 'cpu_s': 88.6875, 'peak_MiB': 78.6, 'bytes_to_date': 96712695}
+2026-12-23T21:19:38+0800 {'uid': 'S1_4018', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 22.039512199989986, 'cpu_s': 21.6875, 'peak_MiB': 79.4, 'bytes_to_date': 911658}
+2026-12-23T21:19:45+0800 {'uid': 'S1_4022', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 23.064827700029127, 'cpu_s': 22.625, 'peak_MiB': 78.6, 'bytes_to_date': 1199721}
+2026-12-23T21:19:46+0800 {'uid': 'S1_4015', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 23.743198200012557, 'cpu_s': 23.359375, 'peak_MiB': 79.9, 'bytes_to_date': 1249165}
+2026-12-23T21:19:47+0800 {'uid': 'S1_4021', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 22.401377100031823, 'cpu_s': 22.0, 'peak_MiB': 68.9, 'bytes_to_date': 925923}
+2026-12-23T21:19:50+0800 {'uid': 'S1_4013', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 22.683595799957402, 'cpu_s': 22.046875, 'peak_MiB': 78.6, 'bytes_to_date': 964978}
+2026-12-23T21:19:53+0800 {'uid': 'S2_4005', 'phase': 'remaining', 'branches': 112, 'elapsed_s': 59.12964220001595, 'cpu_s': 58.046875, 'peak_MiB': 70.8, 'bytes_to_date': 23076846}
+2026-12-23T21:19:58+0800 {'uid': 'S1_4016', 'phase': 'remaining', 'branches': 108, 'elapsed_s': 19.96193829999538, 'cpu_s': 19.609375, 'peak_MiB': 79.4, 'bytes_to_date': 1148932}
+2026-12-23T21:20:07+0800 {'uid': 'S2_4020', 'phase': 'remaining', 'branches': 101, 'elapsed_s': 52.02466589998221, 'cpu_s': 50.921875, 'peak_MiB': 78.5, 'bytes_to_date': 37661332}
+2026-12-23T21:20:09+0800 {'uid': 'S2_4011', 'phase': 'remaining', 'branches': 106, 'elapsed_s': 54.74222390004434, 'cpu_s': 53.71875, 'peak_MiB': 78.3, 'bytes_to_date': 38255735}
+2026-12-23T21:20:24+0800 {'uid': 'S0_4004', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 39.18848379998235, 'cpu_s': 38.609375, 'peak_MiB': 78.6, 'bytes_to_date': 6668292}
+2026-12-23T21:20:25+0800 {'uid': 'S0_4011', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 39.22230839997064, 'cpu_s': 38.5625, 'peak_MiB': 79.9, 'bytes_to_date': 5814320}
+2026-12-23T21:20:26+0800 {'uid': 'S0_4021', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 38.56089179997798, 'cpu_s': 37.875, 'peak_MiB': 68.9, 'bytes_to_date': 5057380}
+2026-12-23T21:20:28+0800 {'uid': 'S0_4022', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 37.6574756000191, 'cpu_s': 37.078125, 'peak_MiB': 78.6, 'bytes_to_date': 7337553}
+2026-12-23T21:20:28+0800 {'uid': 'S0_4016', 'phase': 'remaining', 'branches': 120, 'elapsed_s': 35.82681880000746, 'cpu_s': 35.078125, 'peak_MiB': 70.8, 'bytes_to_date': 4670730}
+2026-12-23T21:20:31+0800 {'uid': 'S0_4014', 'phase': 'remaining', 'branches': 108, 'elapsed_s': 32.90722039999673, 'cpu_s': 32.171875, 'peak_MiB': 79.4, 'bytes_to_date': 11398423}
+2026-12-23T21:21:24+0800 PASS remaining verified trajectories 2758 compressed blocks 11032 bytes 689597196
+2026-12-23T21:21:24+0800 elapsed_s 207.95160390000092

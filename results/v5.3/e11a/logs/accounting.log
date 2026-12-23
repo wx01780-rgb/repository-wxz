@@ -1,0 +1,29 @@
+2026-12-23T21:21:35+0800 {'uid': 'S2_4017', 'phase': 'accounting', 'branches': 80, 'elapsed_s': 6.1821880000061356, 'cpu_s': 1.9375, 'peak_MiB': 49.6, 'bytes_to_date': 0}
+2026-12-23T21:21:37+0800 {'uid': 'S2_4015', 'phase': 'accounting', 'branches': 106, 'elapsed_s': 8.058949700032827, 'cpu_s': 2.625, 'peak_MiB': 50.9, 'bytes_to_date': 0}
+2026-12-23T21:21:38+0800 {'uid': 'S3_4004', 'phase': 'accounting', 'branches': 106, 'elapsed_s': 8.810077700007241, 'cpu_s': 3.15625, 'peak_MiB': 54.9, 'bytes_to_date': 0}
+2026-12-23T21:21:39+0800 {'uid': 'S3_4008', 'phase': 'accounting', 'branches': 111, 'elapsed_s': 10.142490300000645, 'cpu_s': 3.484375, 'peak_MiB': 55.3, 'bytes_to_date': 0}
+2026-12-23T21:21:39+0800 {'uid': 'S3_4018', 'phase': 'accounting', 'branches': 112, 'elapsed_s': 10.111023799981922, 'cpu_s': 3.25, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:39+0800 {'uid': 'S3_4022', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 10.169752900023013, 'cpu_s': 3.53125, 'peak_MiB': 55.0, 'bytes_to_date': 0}
+2026-12-23T21:21:40+0800 {'uid': 'S3_4011', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 10.414371100021526, 'cpu_s': 3.6875, 'peak_MiB': 54.8, 'bytes_to_date': 0}
+2026-12-23T21:21:40+0800 {'uid': 'S3_4019', 'phase': 'accounting', 'branches': 119, 'elapsed_s': 10.932244300027378, 'cpu_s': 3.6875, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:43+0800 {'uid': 'S2_4018', 'phase': 'accounting', 'branches': 89, 'elapsed_s': 7.517574700003024, 'cpu_s': 1.9375, 'peak_MiB': 51.0, 'bytes_to_date': 0}
+2026-12-23T21:21:46+0800 {'uid': 'S1_4022', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 6.114941900013946, 'cpu_s': 1.109375, 'peak_MiB': 55.0, 'bytes_to_date': 0}
+2026-12-23T21:21:46+0800 {'uid': 'S2_4005', 'phase': 'accounting', 'branches': 112, 'elapsed_s': 8.621393199951854, 'cpu_s': 2.40625, 'peak_MiB': 52.0, 'bytes_to_date': 0}
+2026-12-23T21:21:46+0800 {'uid': 'S1_4018', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 6.747397600032855, 'cpu_s': 0.953125, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:46+0800 {'uid': 'S1_4015', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 6.520831000001635, 'cpu_s': 1.09375, 'peak_MiB': 54.8, 'bytes_to_date': 0}
+2026-12-23T21:21:46+0800 {'uid': 'S1_4021', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 6.326607099967077, 'cpu_s': 1.265625, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:48+0800 {'uid': 'S2_4011', 'phase': 'accounting', 'branches': 106, 'elapsed_s': 9.900646099995356, 'cpu_s': 2.546875, 'peak_MiB': 54.9, 'bytes_to_date': 0}
+2026-12-23T21:21:48+0800 {'uid': 'S2_4020', 'phase': 'accounting', 'branches': 113, 'elapsed_s': 9.010232400032692, 'cpu_s': 2.53125, 'peak_MiB': 55.3, 'bytes_to_date': 0}
+2026-12-23T21:21:50+0800 {'uid': 'S1_4013', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 6.849245899997186, 'cpu_s': 1.046875, 'peak_MiB': 51.0, 'bytes_to_date': 0}
+2026-12-23T21:21:51+0800 {'uid': 'S1_4016', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 5.948253599985037, 'cpu_s': 1.390625, 'peak_MiB': 55.0, 'bytes_to_date': 0}
+2026-12-23T21:21:54+0800 {'uid': 'S0_4004', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 7.635931600001641, 'cpu_s': 1.921875, 'peak_MiB': 52.0, 'bytes_to_date': 0}
+2026-12-23T21:21:54+0800 {'uid': 'S0_4011', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 7.483195999986492, 'cpu_s': 1.953125, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:54+0800 {'uid': 'S0_4021', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 7.68396739999298, 'cpu_s': 1.984375, 'peak_MiB': 54.8, 'bytes_to_date': 0}
+2026-12-23T21:21:54+0800 {'uid': 'S0_4022', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 7.935299400007352, 'cpu_s': 1.890625, 'peak_MiB': 55.5, 'bytes_to_date': 0}
+2026-12-23T21:21:56+0800 {'uid': 'S0_4016', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 7.898121100035496, 'cpu_s': 1.578125, 'peak_MiB': 54.9, 'bytes_to_date': 0}
+2026-12-23T21:21:57+0800 {'uid': 'S0_4014', 'phase': 'accounting', 'branches': 120, 'elapsed_s': 8.262829300016165, 'cpu_s': 1.96875, 'peak_MiB': 55.3, 'bytes_to_date': 0}
+2026-12-23T21:21:58+0800 PASS A1_resource 2734
+2026-12-23T21:21:58+0800 PASS A2_dag 2734
+2026-12-23T21:21:59+0800 PASS A3_deadline 33974
+2026-12-23T21:22:00+0800 PASS A4_chain 2734
+2026-12-23T21:22:01+0800 PASS blocker_paths 754
