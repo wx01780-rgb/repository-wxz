@@ -1,4 +1,4 @@
-"""Read-only execution checks. Optionally check all nine records ZIPs and each indexed block."""
+"""Read-only execution checks. Optionally check all eleven records ZIPs and each indexed block."""
 from common import *
 import zipfile
 def verify(o,parts=None):

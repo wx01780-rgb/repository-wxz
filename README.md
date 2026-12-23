@@ -1,5 +1,15 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
+## V5.3 E1.1-A 跨任务影响机制专项诊断
+
+**执行验收通过，停止等待科研验收，G2 未通过。** 24 个历史开发窗口、240 个状态、2,734 个单步替代动作与 24 条基准轨迹全部完成。严格路径中有 7 条涉及已到达业务。未来到达和后续重排高度重叠，不能单独归因。未启动 E1.1-B 或训练。
+
+[专项报告](results/v5.3/e11a/E1.1-A专项诊断报告.md) · [PDF](results/v5.3/e11a/E1.1-A专项诊断报告.pdf) · [数据与日志](results/v5.3/e11a/README.md) · [源码与一键复核](v53/e11a/README.md) · [阶段验收](results/v5.3/e11a/阶段验收.json) · [分卷及校验值](results/v5.3/e11a/archive_index.csv) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.3-e11a)
+
+- 独立分支为 [v5.3-e11a-mechanism-diagnostic](https://github.com/wx01780-rgb/repository-wxz/tree/v5.3-e11a-mechanism-diagnostic)，起点为 553fde8796272fdf70367cf7215eac302b5fc3fe。本轮直接在交付仓库的独立工作树执行，本地旧源码库 v3repo 未改动。未合并 main。
+- 协议及样本锁定提交为 555dbb1f1ffb0e2b2d0afe5b63fa5e0648b14894，配对重放源码为 bc0662a67f215625c9ff0f2cd71fb963702879c0，统计与核验源码为 a55b7d92ad9521e810039cfdb6a9ef16638b97da。
+- 交付源码目录为 v53/e11a，结果目录为 results/v5.3/e11a。发布标签为 hgat-ppo-v5.3-e11a。完整实验包、轻量包、Git 备份及十一份原始轨迹分卷均按文件名核验。
+
 ## V5.3 E1 全局收益辨识能力实验
 
 **实验执行通过，科学目标未通过，等待独立科研审查。** 已完成 84 个正式开发窗口、9,531 个替代动作的六折对照。主分析没有发现稳定的 H1 或 H2 增量，未启动 E2 或训练 PPO。

@@ -9,8 +9,8 @@ def pack(w,out,d):
         if not parts or size+total>96000000:parts.append([]);size=0
         parts[-1].append(u);size+=total
     manifest=[]
-    for k,us in enumerate(parts,1):
-        p=d/f'HGAT-PPO_V5.3_E11A_records_{k:02d}.zip'
+    for k,us in transport_volumes(parts):
+        p=d/f'HGAT-PPO_V5.3_E11A_records_{k}.zip'
         with zipfile.ZipFile(p,'x') as z:
             for u in us:
                 root=w/'records'/u
@@ -25,4 +25,11 @@ def pack(w,out,d):
         manifest.append(dict(file=p.name,windows=' '.join(us),bytes=p.stat().st_size,sha256=sha(p),url='https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e11a/'+p.name))
         log('PASS',p.name,p.stat().st_size,us)
     table(out/'archive_index.csv',manifest)
+def transport_volumes(parts):
+    # Split the first (many-window) ZIP after repeated transport timeouts.
+    for i,us in enumerate(parts,1):
+        if i==1:
+            for j,start in enumerate(range(0,len(us),5)):
+                yield '01'+chr(97+j),us[start:start+5]
+        else:yield f'{i:02d}',us
 if __name__=='__main__':pack(*map(Path,sys.argv[1:]))

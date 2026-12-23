@@ -18,4 +18,9 @@ td code{font-size:11.3px}
 section{font-size:15px;line-height:1.75}
 tr{break-inside:avoid}
 article:last-child td{font-size:12px}
+article:nth-child(7) td{padding:3.7px 5px;font-size:12.6px}
+article:nth-child(7) td:first-child{white-space:nowrap;font-family:Consolas,monospace}
+article:nth-child(7) section{font-size:14.6px}
+article:last-child td code{font-size:11.7px;white-space:nowrap}
+article:last-child pre{padding:8px;background:#edf5f6}
 @media print{html{background:white}article{margin:0}}

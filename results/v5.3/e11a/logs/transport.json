@@ -1,0 +1,32 @@
+{
+  "original": "HGAT-PPO_V5.3_E11A_records_01.zip",
+  "original_sha256": "cc1447e657a974acb873aa59dfc126a0f0fb978220c585fdf3a2294d09b7dd29",
+  "reason": "GitHub transfer timeout, split by window for transfer only",
+  "final": [
+    {
+      "file": "HGAT-PPO_V5.3_E11A_records_01a.zip",
+      "windows": "S0_4004 S0_4011 S0_4014 S0_4016 S0_4021",
+      "bytes": "34777644",
+      "sha256": "041e560fdccb5b0faf5ba32d27c40583ebe404d484105211d864b0c2436ebc25",
+      "url": "https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e11a/HGAT-PPO_V5.3_E11A_records_01a.zip"
+    },
+    {
+      "file": "HGAT-PPO_V5.3_E11A_records_01b.zip",
+      "windows": "S0_4022 S1_4013 S1_4015 S1_4016 S1_4018",
+      "bytes": "12775004",
+      "sha256": "cd60347519868edffb20e66243b56af37bd744f79df37f13ae7eacf10e8effeb",
+      "url": "https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e11a/HGAT-PPO_V5.3_E11A_records_01b.zip"
+    },
+    {
+      "file": "HGAT-PPO_V5.3_E11A_records_01c.zip",
+      "windows": "S1_4021 S1_4022 S2_4005",
+      "bytes": "25885185",
+      "sha256": "6c46fdde70500829160f0f75e76d9fd40f58c1e675b51742b1a0dc318f426834",
+      "url": "https://github.com/wx01780-rgb/repository-wxz/releases/download/hgat-ppo-v5.3-e11a/HGAT-PPO_V5.3_E11A_records_01c.zip"
+    }
+  ],
+  "all_zips": 11,
+  "unchanged_index": "72f4a7f1f4e27341646901b7d5a7efb6f268e9b09bdc6fcbd0700eb1780130d9",
+  "blocks": 11032,
+  "simulation_retries": 0
+}
