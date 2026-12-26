@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290"><rect width="100%" height="100%" fill="#f5f8fa"/><g font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#163952">
+<text x="20" y="29" font-size="18" text-anchor="start" fill="#163952">G2_025 逐窗成本改善率（%）</text>
+<text x="877" y="29" font-size="16" text-anchor="end" fill="#547287">同负载下仍有正负反转</text>
+<text x="222" y="61" font-size="18" text-anchor="middle" fill="#163952">S2</text>
+<path d="M18 159 L432 159" fill="none" stroke="#163952" stroke-width="1" stroke-dasharray="none"/>
+<path d="M18 93 L432 93" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M53 159 L53 138.02743090596758" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="53" y="130.02743090596758" font-size="15" text-anchor="middle" fill="#087768">+0.95</text>
+<text x="53" y="275" font-size="15" text-anchor="middle" fill="#163952">4020</text>
+<path d="M121 159 L121 133.51613726769938" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="121" y="125.51613726769938" font-size="15" text-anchor="middle" fill="#087768">+1.16</text>
+<text x="121" y="275" font-size="15" text-anchor="middle" fill="#163952">4011</text>
+<path d="M189 159 L189 189.84339220035648" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="189" y="206.84339220035648" font-size="15" text-anchor="middle" fill="#b74f2f">-1.40</text>
+<text x="189" y="275" font-size="15" text-anchor="middle" fill="#163952">4005</text>
+<path d="M257 159 L257 227.38647607067273" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="257" y="244.38647607067273" font-size="15" text-anchor="middle" fill="#b74f2f">-3.11</text>
+<text x="257" y="275" font-size="15" text-anchor="middle" fill="#163952">4018</text>
+<path d="M325 159 L325 219.283417007668" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="325" y="236.283417007668" font-size="15" text-anchor="middle" fill="#b74f2f">-2.74</text>
+<text x="325" y="275" font-size="15" text-anchor="middle" fill="#163952">4017</text>
+<path d="M393 159 L393 195.17762758241804" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="393" y="212.17762758241804" font-size="15" text-anchor="middle" fill="#b74f2f">-1.64</text>
+<text x="393" y="275" font-size="15" text-anchor="middle" fill="#163952">4015</text>
+<text x="663" y="61" font-size="18" text-anchor="middle" fill="#163952">S3</text>
+<path d="M459 159 L873 159" fill="none" stroke="#163952" stroke-width="1" stroke-dasharray="none"/>
+<path d="M459 93 L873 93" fill="none" stroke="#087768" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M494 159 L494 99.96626401691944" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="494" y="91.96626401691944" font-size="15" text-anchor="middle" fill="#087768">+2.68</text>
+<text x="494" y="275" font-size="15" text-anchor="middle" fill="#163952">4018</text>
+<path d="M562 159 L562 133.83616268415133" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="562" y="125.83616268415133" font-size="15" text-anchor="middle" fill="#087768">+1.14</text>
+<text x="562" y="275" font-size="15" text-anchor="middle" fill="#163952">4022</text>
+<path d="M630 159 L630 232.22387026591056" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="630" y="249.22387026591056" font-size="15" text-anchor="middle" fill="#b74f2f">-3.33</text>
+<text x="630" y="275" font-size="15" text-anchor="middle" fill="#163952">4004</text>
+<path d="M698 159 L698 200.49710857316342" fill="none" stroke="#b74f2f" stroke-width="20" stroke-dasharray="none"/>
+<text x="698" y="217.49710857316342" font-size="15" text-anchor="middle" fill="#b74f2f">-1.89</text>
+<text x="698" y="275" font-size="15" text-anchor="middle" fill="#163952">4008</text>
+<path d="M766 159 L766 123.93964621615392" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="766" y="115.93964621615392" font-size="15" text-anchor="middle" fill="#087768">+1.59</text>
+<text x="766" y="275" font-size="15" text-anchor="middle" fill="#163952">4011</text>
+<path d="M834 159 L834 88.21906488771067" fill="none" stroke="#087768" stroke-width="20" stroke-dasharray="none"/>
+<text x="834" y="80.21906488771067" font-size="15" text-anchor="middle" fill="#087768">+3.22</text>
+<text x="834" y="275" font-size="15" text-anchor="middle" fill="#163952">4019</text></g></svg>

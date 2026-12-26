@@ -1,5 +1,15 @@
 # HGAT-PPO 飞机装配云边端计算调度
 
+## V5.4-P1 高负载 DAG 超期风险感知调度
+
+**执行验收通过，7 个候选均未通过预定筛选。** 24 个历史开发窗口与 8 种配置完成 192 条轨迹。保留 EDF+EFT，等待科研审查。未启动 P2、PPO 或独立最终测试。
+
+[实验报告](results/v5.4/p1/V5.4-P1实验报告.md) · [PDF](results/v5.4/p1/V5.4-P1实验报告.pdf) · [数据及日志](results/v5.4/p1/README.md) · [筛选结果](results/v5.4/p1/screening.csv) · [源码及复核](v54/p1/README.md) · [动作分卷](results/v5.4/p1/archive_index.csv) · [GitHub Release](https://github.com/wx01780-rgb/repository-wxz/releases/tag/hgat-ppo-v5.4-p1)
+
+- [独立分支 v5.4-p1-risk-scheduling](https://github.com/wx01780-rgb/repository-wxz/tree/v5.4-p1-risk-scheduling) 从 E1.1-A 交付点 a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e 建立。本版实验在 GitHub 交付仓库的独立工作树执行，未修改本地旧源码库 v3repo，未合并 main。
+- 运行前锁定协议和实验源码的提交为 614ed430d3ef028e28b042a1d10058cff58ffa9b。逐业务数据和复核程序提交为 c55a04ece41405b1b18622ad15ba6b75ad97d597。
+- 源码在 v54/p1，结果在 results/v5.4/p1。发布标签为 hgat-ppo-v5.4-p1，完整交付包括实验包、轻量复核包、增量 Git 备份、四个动作分卷及 SHA-256 清单。
+
 ## V5.3 E1.1-A 跨任务影响机制专项诊断
 
 **执行验收通过，停止等待科研验收，G2 未通过。** 24 个历史开发窗口、240 个状态、2,734 个单步替代动作与 24 条基准轨迹全部完成。严格路径中有 7 条涉及已到达业务。未来到达和后续重排高度重叠，不能单独归因。未启动 E1.1-B 或训练。
