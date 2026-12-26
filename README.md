@@ -8,6 +8,7 @@
 
 - [独立分支 v5.4-p1-risk-scheduling](https://github.com/wx01780-rgb/repository-wxz/tree/v5.4-p1-risk-scheduling) 从 E1.1-A 交付点 a16ab8c98736a1b5e5894bc427c5dcc9afe0d73e 建立。本版实验在 GitHub 交付仓库的独立工作树执行，未修改本地旧源码库 v3repo，未合并 main。
 - 运行前锁定协议和实验源码的提交为 614ed430d3ef028e28b042a1d10058cff58ffa9b。逐业务数据和复核程序提交为 c55a04ece41405b1b18622ad15ba6b75ad97d597。
+- [交付提交 eb706e3699d87a8032422d424305c1f01f335c06](https://github.com/wx01780-rgb/repository-wxz/commit/eb706e3699d87a8032422d424305c1f01f335c06) 已发布。查看[发布核验和附件校验值](results/v5.4/p1/发布核验.md)。发布后仅补充核验记录，标签仍对应交付提交。
 - 源码在 v54/p1，结果在 results/v5.4/p1。发布标签为 hgat-ppo-v5.4-p1，完整交付包括实验包、轻量复核包、增量 Git 备份、四个动作分卷及 SHA-256 清单。
 
 ## V5.3 E1.1-A 跨任务影响机制专项诊断
