@@ -1,0 +1,7 @@
+﻿file,function,attributes,keys,result
+policy.py,remember,,,PASS
+policy.py,projection,append copy get,c nodes out pred src upload,PASS
+policy.py,paths,,c pred,PASS
+policy.py,ds,append jobs ready setdefault t tail,D at nodes,PASS
+policy.py,core,count ready t tail,,PASS
+policy.py,choose,choose count jobs ready,D at,PASS

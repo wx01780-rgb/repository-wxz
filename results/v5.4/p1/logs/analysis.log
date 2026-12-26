@@ -1,0 +1,7 @@
+G2_025 -0.16568766884380748 nearest_only S2_cost S3_cost
+G2_050 -3.4323902970205884 reject S2_cost S3_cost
+G3_025 -9.995764589490925 reject S2_cost S3_cost S3_late
+G1 -11.276711514186658 reject S2_cost S3_cost S2_late S3_late
+G3_050 -15.386762827520709 reject S2_cost S3_cost S2_late S3_late
+G3_100 -16.164478206777954 reject S0_cost S2_cost S3_cost S2_late S3_late
+G2_100 -2.6979732309419036 reject S0_cost S1_cost S2_cost S3_cost S2_late S3_late

@@ -1,0 +1,25 @@
+﻿test,detail,result
+fork_join,"([22, 22, 23, 22], [0.51, 0.76, 1.26, 1.385])",PASS
+sink_return,1.4,PASS
+longest_optimistic_path,"[1.375, 0.375, 0.875, 0.125]",PASS
+completed_and_reserved,"(0.9099999999999999, [0, 22, 22], [0.9, 1.4, 1.9])",PASS
+remaining_seconds,0.9099999999999999,PASS
+stable_ties,job then node then core,PASS
+full_wait,all full,PASS
+virtual_full_actual_mask,"virtual 22, actual 0",PASS
+within_job_priority,longer path,PASS
+node_tie,smaller node,PASS
+slack_sign,"same deadline, larger remaining first",PASS
+empty_ready,future arrival hidden,PASS
+input_and_back,seconds,PASS
+CA_span_sign,0.5 vs 0.52; CA 0.625 vs 0.57,PASS
+lambda_zero,"(0, 0, 0)",PASS
+EFT_return,sink return included,PASS
+poison_G0,G0,PASS
+poison_G1,G1,PASS
+poison_G2_025,G2_025,PASS
+poison_G2_050,G2_050,PASS
+poison_G2_100,G2_100,PASS
+poison_G3_025,G3_025,PASS
+poison_G3_050,G3_050,PASS
+poison_G3_100,G3_100,PASS
